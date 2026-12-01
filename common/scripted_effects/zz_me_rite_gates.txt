@@ -1,0 +1,272 @@
+﻿# ME: Religious Scholar level 2+ (me_scholar_can_alter_rite_trigger) is required for everything that reinterprets an
+# existing rite or founds a new one on its own. Each effect below is a copy of the PAM/vanilla original with that
+# requirement added; nothing else is changed.
+# File name must load AFTER pam_effects.txt, 00_religion_effects.txt, pam_heresy_shared_effects.txt and 11_dlc_pam_scripted_effects.txt.
+# If you used zz_me_rite_drift_gate.txt, delete it: the drift override now lives here.
+
+@hor_drift_low_fervor = 40
+@hor_drift_high_fervor = 70
+
+# Yearly Head-of-Rite divergence drift (PAM). The Head of Rite must be a level 2+ scholar.
+rite_yearly_hor_divergence_drift_effect = {
+	if = {
+		limit = {
+			this != faith.main_rite
+			# We leave rites that are already heretical alone, since heresy already covers that range
+			"divergence(faith.main_rite)" < faith.heresy_threshold
+			head_of_rite ?= {
+				is_available_ai_adult = yes
+				NOT = { has_character_flag = hor_already_drifted_rite_flag }
+				me_scholar_can_alter_rite_trigger = yes
+			}
+		}
+		random = {
+			chance = {
+				value = 4
+				# Low fervor: lots of room for reinterpretation
+				if = {
+					limit = { faith.fervor <= @hor_drift_low_fervor }
+					add = 6
+				}
+				# Stable faith: rare drift
+				if = {
+					limit = { faith.fervor >= @hor_drift_high_fervor }
+					add = -2
+				}
+				# Unfulfilled HoR's do changes more often
+				if = {
+					limit = {
+						head_of_rite ?= {
+							spiritual_fulfillment <= 0
+						}
+					}
+					add = 4
+				}
+				if = {
+					limit = { head_of_rite ?= { has_trait = heresiarch } }
+					add = 25
+				}
+				min = 1
+			}
+
+			rite_yearly_hor_divergence_drift_apply_effect = yes
+		}
+	}
+}
+
+# New rites from the monthly rite growth pulse (vanilla). The founder must be a level 2+ scholar.
+rite_growth_pick_founder_effect = {
+	random_faith_ruler = {
+		limit = { # Archbishops that actually know shit
+			is_eligible_rite_growth_founder_trigger = yes
+			me_scholar_can_alter_rite_trigger = yes
+			rite_growth_founder_is_well_versed_trigger = yes
+			OR = {
+				rite_growth_holds_sizable_clerical_region_trigger = yes # Is an Archbishop with a sizable see
+				exists = clerical_elector_title # Is a cardinal
+			}
+		}
+		alternative_limit = { # Archbishops making shit up
+			is_eligible_rite_growth_founder_trigger = yes
+			me_scholar_can_alter_rite_trigger = yes
+			OR = {
+				rite_growth_holds_sizable_clerical_region_trigger = yes # Is an Archbishop with a sizable see
+				exists = clerical_elector_title # Is a cardinal
+			}
+		}
+		alternative_limit = { # Rulers that know shit
+			is_eligible_rite_growth_founder_trigger = yes
+			me_scholar_can_alter_rite_trigger = yes
+			rite_growth_founder_is_well_versed_trigger = yes
+		}
+		alternative_limit = { # Rulers making shit up
+			is_eligible_rite_growth_founder_trigger = yes
+			me_scholar_can_alter_rite_trigger = yes
+		}
+
+		weight = {
+			base = 1
+			# Tier weight - higher tier reaches more land.
+			modifier = {
+				add = 5
+				highest_held_title_tier >= tier_kingdom
+			}
+			# In faiths with archbishops, prefer the archbishops themselves.
+			modifier = {
+				add = 50
+				root = { has_doctrine_parameter = has_clerical_regions }
+				rite_growth_holds_sizable_clerical_region_trigger = yes
+			}
+			# An archbishop with a king inside an existing clerical region is the "perfect" candidate.
+			modifier = {
+				add = 100
+				root = { has_doctrine_parameter = has_clerical_regions }
+				save_temporary_scope_as = ruler_check
+				any_held_title = {
+					has_clerical_region = yes
+					clerical_region_size >= rite_growth_min_clerical_region_size
+					any_ruler_in_clerical_region = {
+						faith = root
+						is_landed = yes
+						highest_held_title_tier = tier_kingdom
+						NOR = {
+							this = scope:ruler_check
+							has_trait = heresiarch
+							has_trait = herald
+							recently_converted_faith_trigger = yes
+							has_character_flag = recently_converted_by_rite_growth
+							this = faith.religious_head
+							rite.head_of_rite ?= this
+						}
+						NOT = { any_held_title = { has_clerical_region = yes } }
+					}
+				}
+			}
+			# No clerical regions: prefer founders amid a dense source-rite cluster
+			modifier = {
+				add = 25
+				root = { NOT = { has_doctrine_parameter = has_clerical_regions } }
+				any_sub_realm_county = {
+					rite = scope:source_rite
+					count >= 10
+				}
+			}
+			modifier = {
+				add = 15
+				root = { NOT = { has_doctrine_parameter = has_clerical_regions } }
+				any_held_title = {
+					tier = tier_county
+					rite = scope:source_rite
+					count >= 3
+				}
+			}
+			# Would come up with interesting new rites
+			modifier = {
+				add = 15
+				OR = {
+					has_trait = eccentric
+					has_trait = possessed
+					has_trait = lunatic
+				}
+			}
+			# Theological fitness traits.
+			modifier = {
+				add = 10
+				OR = {
+					has_trait = theologian
+					has_trait = lifestyle_scholar
+					has_trait = lifestyle_mystic
+					has_trait = devoted
+				}
+			}
+			modifier = {
+				factor = 2
+				has_focus = learning_theology_focus
+			}
+			modifier = {
+				factor = 2
+				has_trait = zealous
+			}
+			# Strong negative for those very loyal to the religious head
+			modifier = {
+				factor = 0
+				# Headless faiths have nobody to be loyal to
+				exists = faith.religious_head
+				opinion = {
+					target = faith.religious_head
+					value >= 75
+				}
+			}
+			# Within the clerical region of your head of faith
+			modifier = {
+				factor = 0
+				exists = faith.religious_head.capital_county.clerical_region_title
+				capital_county.clerical_region_title ?= faith.religious_head.capital_county.clerical_region_title
+			}
+		}
+
+		save_scope_as = founder
+	}
+}
+
+# Light heresy outbreak (PAM): the diverging rite's AI Head of Rite must be a level 2+ scholar.
+pam_heresy_c1_pick_diverging_rite_effect = {
+	clear_saved_scope = diverging_rite
+
+	random_faith_rite = {
+		limit = {
+			this != faith.main_rite
+			rite_counties >= 1
+			head_of_rite ?= {
+				is_ai = yes
+				me_scholar_can_alter_rite_trigger = yes
+			}
+		}
+
+		weight = {
+			base = 5
+			# More divergent rites are more likely to deepen further.
+			modifier = {
+				add = 10
+				"divergence(faith.main_rite)" >= 25
+			}
+			modifier = {
+				add = 20
+				"divergence(faith.main_rite)" >= 50
+			}
+			modifier = {
+				add = 20
+				"divergence(faith.main_rite)" >= 75
+			}
+			# Pluralism-resistant rites are less prone to lurching toward heresy.
+			modifier = {
+				factor = 0.5
+				rite_has_parameter = pluralism_pluralistic_resistant_to_heresy
+			}
+			# Insular Celtic and Mozarabic are doctrinally weird but historically not the seedbed for heresy outbreaks; dampen without excluding outright.
+			modifier = {
+				factor = 0.1
+				OR = {
+					this = rite:insular_celtic
+					this = rite:mozarabic_church
+				}
+			}
+		}
+
+		save_scope_as = diverging_rite
+	}
+}
+
+# New Head of Faith recasting a core tenet (PAM): the new Head of Faith must be a level 2+ scholar.
+head_of_faith_change_core_tenet_effect = {
+	head_of_faith_set_up_change_core_tenet_effect = yes # Decoupled so it can also be used in the UI
+
+	rite = { save_scope_as = pam_recast_rite }
+	if = {
+		limit = {
+			me_scholar_can_alter_rite_trigger = yes
+			exists = scope:tenet_to_add
+			exists = scope:tenet_to_remove
+			# The new Pope is already head of the rite here, so we look for the edit marker on the players
+			NOT = {
+				any_player = {
+					rite = scope:pam_recast_rite
+					exists = var:has_edited_a_rite
+				}
+			}
+		}
+		save_scope_as = pam_recast_pope
+		scope:pam_recast_rite = {
+			remove_rite_tenet = scope:tenet_to_remove
+			add_rite_tenet = scope:tenet_to_add
+		}
+		pam_pope_core_tenet_popularity_catalyst_effect = yes
+		# Only an AI Pope reaches this branch
+		every_player = {
+			limit = {
+				rite = scope:pam_recast_rite
+			}
+			trigger_event = pam_clergy_events.0003
+		}
+	}
+}

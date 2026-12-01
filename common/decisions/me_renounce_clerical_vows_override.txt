@@ -1,0 +1,57 @@
+﻿# Override of renounce_clerical_vows_decision (10_religious_decisions.txt).
+# Only change: ai_potential excludes monastic holy order governments.
+renounce_clerical_vows_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/pam_decision_act_of_devotion.dds"
+	}
+	sort_order = 280
+	decision_group_type = religious
+	desc = renounce_clerical_vows_decision_desc
+	selection_tooltip = renounce_clerical_vows_decision_tooltip
+
+	is_shown = {
+		is_clergy = yes
+		has_trait = devoted
+		# Can't reuse marriage_clergy_can_marry_trigger: it hard-blocks devoted, which is the trait this removes.
+		OR = {
+			rite = { rite_has_parameter = clergy_can_marry }
+			top_participant_group:the_christian_church ?= { has_participant_group_parameter = clergy_can_marry }
+		}
+	}
+
+	is_valid = {
+		has_trait = devoted
+	}
+
+	effect = {
+		stress_and_fulfillment_impact = {
+			zealous = medium_stress_impact_gain
+			humble = medium_stress_impact_gain
+			cynical = medium_stress_impact_loss
+		}
+		remove_trait = devoted
+	}
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 120
+		duchy = 60
+		kingdom = 60
+		empire = 60
+		hegemony = 60
+	}
+
+	ai_potential = {
+		has_trait = devoted
+		NOR = {
+			has_trait = chaste
+			has_trait = celibate
+			# ME: AI order masters should not drop their vows through this decision
+			government_has_flag = government_is_monastic_holy_order
+		}
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

@@ -1,0 +1,16 @@
+﻿### Family names (nisbas) of the Sunni Imams in history/characters/me_sunni_imam.txt
+
+me_sunni_kufi = {
+	name = "dynn_me_sunni_kufi"
+	culture = "levantine"
+}
+
+me_sunni_asbahi = {
+	name = "dynn_me_sunni_asbahi"
+	culture = "bedouin"
+}
+
+me_sunni_dhuhli = {
+	name = "dynn_me_sunni_dhuhli"
+	culture = "levantine"
+}

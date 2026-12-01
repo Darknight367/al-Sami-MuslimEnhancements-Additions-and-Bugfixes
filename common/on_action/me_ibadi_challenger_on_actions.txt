@@ -1,0 +1,40 @@
+﻿# STEP 1 (experimental): at game start, make the Rustamid Wahbi Imamate (d_wahbiya) a rival Head of Faith
+# (challenger) of the Ibadi faith, instead of a stand-alone head-of-rite title.
+# Effect used: <sponsor title> = { sponsor_new_religious_head_challenger = <challenger title> }
+# (same call pam_establish_antipope_effect makes for a self-declared antipope, where the sponsor is the challenger title itself).
+#
+# Only runs when d_wahbiya has a holder of the Ibadi faith who is not the Ibadi Head of Faith, so later start dates
+# (where d_wahbiya is vacant) are skipped.
+on_game_start = {
+	on_actions = {
+		me_wahbi_challenger_game_start
+	}
+}
+
+me_wahbi_challenger_game_start = {
+	effect = {
+		if = {
+			limit = {
+				exists = title:d_wahbiya.holder
+				exists = faith:ibadi.religious_head
+				title:d_wahbiya.holder.faith = faith:ibadi
+				title:d_wahbiya.holder != faith:ibadi.religious_head
+				faith:ibadi = {
+					NOT = {
+						any_religious_head_challenger = {
+							this = title:d_wahbiya
+						}
+					}
+				}
+			}
+			title:d_wahbiya.holder = {
+				add_character_flag = antipope_flag
+			}
+			# If the engine rejects a title with no de jure land here, uncomment the next line:
+			# title:d_wahbiya = { set_landless_title = yes }
+			title:d_wahbiya = {
+				sponsor_new_religious_head_challenger = title:d_wahbiya
+			}
+		}
+	}
+}

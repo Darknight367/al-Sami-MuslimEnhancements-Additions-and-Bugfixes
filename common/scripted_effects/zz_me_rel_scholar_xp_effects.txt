@@ -1,0 +1,169 @@
+﻿# ME: Religious Scholar experience from the University Visit and from Pilgrimage / Hajj.
+
+# Adds lifestyle_scholar XP according to the activity's success level.
+# $ACTIVITY$ = activity scope, $T0$..$T3$ = XP at levels 1..4.
+me_scholar_add_tier_xp_effect = {
+	if = {
+		limit = {
+			$ACTIVITY$ ?= {
+				has_variable = activity_special_type_progression
+				var:activity_special_type_progression >= 100
+			}
+		}
+		add_trait_xp = { trait = lifestyle_scholar value = $T4$ }
+	}
+	else_if = {
+		limit = {
+			$ACTIVITY$ ?= {
+				has_variable = activity_special_type_progression
+				var:activity_special_type_progression >= 75
+			}
+		}
+		add_trait_xp = { trait = lifestyle_scholar value = $T3$ }
+	}
+	else_if = {
+		limit = {
+			$ACTIVITY$ ?= {
+				has_variable = activity_special_type_progression
+				var:activity_special_type_progression >= 50
+			}
+		}
+		add_trait_xp = { trait = lifestyle_scholar value = $T2$ }
+	}
+	else_if = {
+		limit = {
+			$ACTIVITY$ ?= {
+				has_variable = activity_special_type_progression
+				var:activity_special_type_progression >= 25
+			}
+		}
+		add_trait_xp = { trait = lifestyle_scholar value = $T1$ }
+	}
+	else = {
+		add_trait_xp = { trait = lifestyle_scholar value = $T0$ }
+	}
+}
+
+# Override of PAM's pam_tenet_scholasticism_university_bonus_effect (pam_effects.txt).
+pam_tenet_scholasticism_university_bonus_effect = {
+	if = {
+		limit = {
+			rite = { rite_has_parameter = tenet_scholasticism_university_bonus }
+		}
+		add_character_modifier = {
+			modifier = tenet_scholasticism_modifier
+			years = 20
+		}
+	}
+	if = {
+		limit = {
+			has_trait = lifestyle_scholar
+			has_trait_xp = { trait = lifestyle_scholar value < 100 }
+		}
+		me_scholar_add_tier_xp_effect = { ACTIVITY = scope:activity T0 = 0 T1 = 15 T2 = 20 T3 = 25 T4 = 30 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_trait = lifestyle_scholar }
+		}
+		add_trait = lifestyle_scholar
+		me_scholar_add_tier_xp_effect = { ACTIVITY = scope:activity T0 = 0 T1 = 10 T2 = 15 T3 = 20 T4 = 25 }
+	}
+}
+
+# Override of pilgrimage_completed_log_entry_effect (00_pilgrimage_effects.txt). Only change: the marked ME block at the end.
+# Called for the host in the on_end of activity_pilgrimage, for both Pilgrimage and Hajj.
+pilgrimage_completed_log_entry_effect = {
+	if = {
+		limit = { has_hajj_pilgrimage_type_trigger = yes }
+		involved_activity = {
+			add_activity_log_entry = {
+				key = hajj_completed_log
+				tags = { completed }
+				score = 100
+				show_in_conclusion = yes
+				character = root
+				#Effects
+				root = {
+					#This effect applies traits/xp as appropriate and ALSO calls give_pilgrimage_reward_effect
+					give_hajj_trait_or_xp_effect = yes
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { exists = involved_activity }
+		involved_activity = {
+			add_activity_log_entry = {
+				key = pilgrimage_completed_log
+				tags = { completed }
+				score = 100
+				show_in_conclusion = yes
+				character = root
+				#Effects
+				root = {
+					#This effect applies traits/xp as appropriate and also calls give_pilgrimage_reward_effect
+					give_pilgrimage_reward_effect = yes
+				}
+			}
+		}
+	}
+	pam_vows_of_poverty_host_completion_piety_effect = yes
+	# ME: Religious Scholar from a completed pilgrimage or hajj.
+	if = {
+		limit = {
+			has_trait = lifestyle_scholar
+			has_trait_xp = { trait = lifestyle_scholar value < 100 }
+		}
+		me_scholar_add_tier_xp_effect = { ACTIVITY = involved_activity T0 = 0 T1 = 5 T2 = 7 T3 = 10 T4 = 15 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_trait = lifestyle_scholar }
+			exists = involved_activity
+		}
+		random = {
+			chance = {
+				value = 0
+				if = {
+					limit = {
+						involved_activity ?= {
+							has_variable = activity_special_type_progression
+							var:activity_special_type_progression >= 100
+						}
+					}
+					add = 50
+				}
+				else_if = {
+					limit = {
+						involved_activity ?= {
+							has_variable = activity_special_type_progression
+							var:activity_special_type_progression >= 75
+						}
+					}
+					add = 35
+				}
+				else_if = {
+					limit = {
+						involved_activity ?= {
+							has_variable = activity_special_type_progression
+							var:activity_special_type_progression >= 50
+						}
+					}
+					add = 25
+				}
+				else_if = {
+					limit = {
+						involved_activity ?= {
+							has_variable = activity_special_type_progression
+							var:activity_special_type_progression >= 25
+						}
+					}
+					add = 20
+				}
+			}
+			add_trait = lifestyle_scholar
+			me_scholar_add_tier_xp_effect = { ACTIVITY = involved_activity T0 = 0 T1 = 5 T2 = 7 T3 = 10 T4 = 15 }
+		}
+	}
+}

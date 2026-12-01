@@ -1,0 +1,56 @@
+﻿### Antipope ###
+antipope_caliph_male = {
+	type = character
+	gender = male
+	special = holder
+	priority = 303
+	flag = antipope_flag
+	faiths = { sunni shia masmudi mutazila karrami }
+	flavourization_rules = {
+		target_character = yes
+		top_liege = no
+		spouse_takes_title = no
+	}
+}
+
+antipope_caliph_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 303
+	flag = antipope_flag
+	faiths = { sunni shia masmudi mutazila karrami }
+	flavourization_rules = {
+		target_character = yes
+		top_liege = no
+		spouse_takes_title = no
+	}
+}
+
+antipope_imam_male = {
+	type = character
+	gender = male
+	special = holder
+	priority = 303
+	flag = antipope_flag
+	faiths = { ithna_ashari zayidi kharijite najdat ibadi }
+	flavourization_rules = {
+		target_character = yes
+		top_liege = no
+		spouse_takes_title = no
+	}
+}
+
+antipope_imam_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 303
+	flag = antipope_flag
+	faiths = { ithna_ashari zayidi kharijite najdat ibadi }
+	flavourization_rules = {
+		target_character = yes
+		top_liege = no
+		spouse_takes_title = no
+	}
+}

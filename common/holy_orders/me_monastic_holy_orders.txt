@@ -1,0 +1,274 @@
+﻿# iranian
+ho_culture_sufis_iranian = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = { has_cultural_pillar = heritage_iranian }
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_darvishan
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# berber
+ho_culture_sufis_berber = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = { has_cultural_pillar = heritage_berber }
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_murabitun
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# east_african
+ho_culture_sufis_east_african = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = {
+			OR = {
+				has_cultural_pillar = heritage_east_african
+				has_cultural_pillar = heritage_somalian
+				has_cultural_pillar = heritage_bantu
+			}
+		}
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_wadaado
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# sahel_west_central
+ho_culture_sufis_sahel_west_central = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = {
+			OR = {
+				has_cultural_pillar = heritage_sahelian
+				has_cultural_pillar = heritage_central_african
+				has_cultural_pillar = heritage_senegambian
+				has_cultural_pillar = heritage_west_african
+				has_cultural_pillar = heritage_akan
+				has_cultural_pillar = heritage_yoruba
+			}
+		}
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_marabouts
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# arabic
+ho_culture_sufis_arabic = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = {
+			OR = {
+				has_cultural_pillar = heritage_arabic
+				has_cultural_pillar = heritage_iberian
+			}
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_fuqara
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# generic fallback: any heritage not listed above
+ho_culture_sufis = {
+
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_order_unique_culture_trigger = yes
+		scope:founder.culture = {
+			NOR = {
+				has_cultural_pillar = heritage_iranian
+				has_cultural_pillar = heritage_berber
+				has_cultural_pillar = heritage_east_african
+				has_cultural_pillar = heritage_somalian
+				has_cultural_pillar = heritage_bantu
+				has_cultural_pillar = heritage_sahelian
+				has_cultural_pillar = heritage_central_african
+				has_cultural_pillar = heritage_senegambian
+				has_cultural_pillar = heritage_west_african
+				has_cultural_pillar = heritage_akan
+				has_cultural_pillar = heritage_yoruba
+				has_cultural_pillar = heritage_arabic
+				has_cultural_pillar = heritage_iberian
+			}
+		}
+	}
+
+	weight = {
+		value = 50000
+	}
+
+	effect = {
+		set_variable = {
+			name = culture_sufis
+			value = scope:founder.culture
+		}
+	}
+
+	name = holy_order_culture_sufis
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+ 
+# School of [Place]
+ho_sufis_school_place = {
+ 
+	trigger = {
+		me_sufi_order_base_trigger = yes
+	}
+ 
+	weight = {
+		value = 20000
+	}
+ 
+	effect = {
+	}
+ 
+	name = holy_order_school_place_name
+	government = monastic_holy_order_government
+	type = monastic
+}
+ 
+# Circle of [Place]
+ho_sufis_circle_place = {
+ 
+	trigger = {
+		me_sufi_order_base_trigger = yes
+	}
+ 
+	weight = {
+		value = 20000
+	}
+ 
+	effect = {
+	}
+ 
+	name = holy_order_circle_place_name
+	government = monastic_holy_order_government
+	type = monastic
+}
+
+# [Founder]iyya
+ho_sufis_founder_iyya = {
+ 
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_scholar_founder_trigger = yes
+		me_sufi_iyya_unique_trigger = yes
+		current_year >= 900
+	}
+ 
+	weight = {
+		value = 1000000
+	}
+ 
+	effect = {
+		set_variable = {
+			name = me_sufi_iyya_founder
+			value = scope:founder
+		}
+	}
+ 
+	name = holy_order_founder_iyya
+	government = monastic_holy_order_government
+	type = monastic
+}
+ 
+# Companions of [Founder]
+ho_sufis_companions_founder = {
+ 
+	trigger = {
+		me_sufi_order_base_trigger = yes
+		me_sufi_scholar_founder_trigger = yes
+		me_sufi_companions_unique_trigger = yes
+	}
+ 
+	weight = {
+		value = 1000000
+	}
+ 
+	effect = {
+		set_variable = {
+			name = me_sufi_companions_founder
+			value = scope:founder
+		}
+	}
+ 
+	name = holy_order_companions_founder
+	government = monastic_holy_order_government
+	type = monastic
+}

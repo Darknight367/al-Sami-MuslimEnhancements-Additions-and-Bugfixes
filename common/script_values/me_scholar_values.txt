@@ -1,0 +1,9 @@
+﻿# Read by the rite creation window (gui/window_rite_creation.gui): 1 if the player may modify or create a rite, else 0.
+# Character scope. Uses me_scholar_can_alter_rite_trigger (Religious Scholar level 2+).
+me_rite_alter_allowed_value = {
+	value = 0
+	if = {
+		limit = { me_scholar_can_alter_rite_trigger = yes }
+		add = 1
+	}
+}

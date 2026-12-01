@@ -1,0 +1,19 @@
+﻿me_asad_dynasty = {
+    name = "dynn_me_asad_dynasty"
+    dynasty = 7296
+    culture = "bedouin"
+    forced_coa_religiongroup = muslim_group
+}
+
+me_zubayrid_dynasty = {
+    name = "dynn_me_zubayrid_dynasty"
+    dynasty = 7296
+}
+
+
+me_muttalib_dynasty = {
+    name = "dynn_me_muttalib_dynasty"
+    dynasty = 7296
+    culture = "bedouin"
+    forced_coa_religiongroup = muslim_group
+}

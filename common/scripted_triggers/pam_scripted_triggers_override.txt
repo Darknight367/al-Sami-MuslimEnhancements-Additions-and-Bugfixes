@@ -1,0 +1,250 @@
+﻿
+faith_has_monasticism_trigger = {
+	OR = {
+		has_doctrine = doctrine_monasticism_encouraged
+		has_doctrine = doctrine_monasticism_accepted
+		has_doctrine = doctrine_monasticism_sufi
+		main_rite = {
+			OR = {
+				rite_has_doctrine = doctrine_monasticism_encouraged
+				rite_has_doctrine = doctrine_monasticism_accepted
+				rite_has_doctrine = doctrine_monasticism_sufi
+			}
+		}
+	}
+}
+
+can_have_theological_agent_puppet_trigger = {
+	can_have_puppets_trigger = yes
+	rite = {
+		OR = {
+			rite_has_doctrine = doctrine_theocracy_temporal
+			rite_has_doctrine = doctrine_monasticism_accepted
+			rite_has_doctrine = doctrine_monasticism_encouraged
+			rite_has_doctrine = doctrine_monasticism_sufi
+		}
+	}
+	has_pam_dlc_trigger = yes
+}
+
+pam_doctrine_can_be_reaffirm = {
+	OR = {
+		this = doctrine:doctrine_monogamy
+		this = doctrine:doctrine_polygamy
+		this = doctrine:doctrine_concubines
+
+		this = doctrine:doctrine_divorce_disallowed
+		this = doctrine:doctrine_divorce_approval
+		this = doctrine:doctrine_divorce_allowed
+
+		this = doctrine:doctrine_bastardry_none
+		this = doctrine:doctrine_bastardry_legitimization
+		this = doctrine:doctrine_bastardry_all
+
+		this = doctrine:doctrine_homosexuality_crime
+		this = doctrine:doctrine_homosexuality_shunned
+		this = doctrine:doctrine_homosexuality_accepted
+
+		this = doctrine:doctrine_deviancy_crime
+		this = doctrine:doctrine_deviancy_shunned
+		this = doctrine:doctrine_deviancy_accepted
+		this = doctrine:doctrine_deviancy_virtuous
+
+		this = doctrine:doctrine_adultery_men_crime
+		this = doctrine:doctrine_adultery_men_shunned
+		this = doctrine:doctrine_adultery_men_accepted
+
+		this = doctrine:doctrine_adultery_women_crime
+		this = doctrine:doctrine_adultery_women_shunned
+		this = doctrine:doctrine_adultery_women_accepted
+
+		this = doctrine:doctrine_kinslaying_any_dynasty_member_crime
+		this = doctrine:doctrine_kinslaying_extended_family_crime
+		this = doctrine:doctrine_kinslaying_close_kin_crime
+		this = doctrine:doctrine_kinslaying_shunned
+		this = doctrine:doctrine_kinslaying_accepted
+
+		this = doctrine:doctrine_witchcraft_crime
+		this = doctrine:doctrine_witchcraft_shunned
+		this = doctrine:doctrine_witchcraft_accepted
+		this = doctrine:doctrine_witchcraft_virtuous
+
+		this = doctrine:doctrine_gender_male_dominated
+		this = doctrine:doctrine_gender_equal
+		this = doctrine:doctrine_gender_female_dominated
+
+		this = doctrine:doctrine_consanguinity_dynastic
+		this = doctrine:doctrine_consanguinity_restricted
+		this = doctrine:doctrine_consanguinity_cousins
+		this = doctrine:doctrine_consanguinity_aunt_nephew_and_uncle_niece
+		this = doctrine:doctrine_consanguinity_unrestricted
+
+		this = doctrine:doctrine_pluralism_fundamentalist
+		this = doctrine:doctrine_pluralism_righteous
+		this = doctrine:doctrine_pluralism_pluralistic
+
+		this = doctrine:doctrine_theocracy_temporal
+		this = doctrine:doctrine_theocracy_lay_clergy
+
+		this = doctrine:doctrine_no_head
+		this = doctrine:doctrine_spiritual_head
+		this = doctrine:doctrine_temporal_head
+
+		this = doctrine:doctrine_clerical_function_taxation
+		this = doctrine:doctrine_clerical_function_alms_and_pacification
+		this = doctrine:doctrine_clerical_function_recruitment
+
+		this = doctrine:doctrine_clerical_gender_male_only
+		this = doctrine:doctrine_clerical_gender_either
+		this = doctrine:doctrine_clerical_gender_female_only
+
+		this = doctrine:doctrine_clerical_marriage_allowed
+		this = doctrine:doctrine_clerical_marriage_disallowed
+
+		this = doctrine:doctrine_clerical_succession_temporal_appointment
+		this = doctrine:doctrine_clerical_succession_spiritual_appointment
+		this = doctrine:doctrine_clerical_succession_temporal_fixed_appointment
+		this = doctrine:doctrine_clerical_succession_spiritual_fixed_appointment
+		this = doctrine:doctrine_clerical_succession_conditional
+
+		this = doctrine:doctrine_pilgrimage_forbidden
+		this = doctrine:doctrine_pilgrimage_encouraged
+		this = doctrine:doctrine_pilgrimage_local_rites
+		this = doctrine:doctrine_pilgrimage_mandatory
+		this = doctrine:doctrine_pilgrimage_mandatory_hajj
+
+		this = doctrine:doctrine_funeral_stoic
+		this = doctrine:doctrine_funeral_bewailment
+		this = doctrine:doctrine_funeral_cremation
+		this = doctrine:doctrine_funeral_sky_burial
+		this = doctrine:doctrine_funeral_mummification
+		this = doctrine:doctrine_family_rites
+
+		this = doctrine:doctrine_no_anointment
+		this = doctrine:doctrine_anointment_permitted
+		this = doctrine:doctrine_imperial_anointment
+
+		this = doctrine:doctrine_monotheist
+		this = doctrine:doctrine_polytheist
+
+		this = doctrine:doctrine_monasticism_encouraged
+		this = doctrine:doctrine_monasticism_accepted
+		this = doctrine:doctrine_monasticism_sufi
+		this = doctrine:doctrine_monasticism_absent
+		this = doctrine:doctrine_monasticism_forbidden
+
+		this = doctrine:doctrine_sacraments_central
+		this = doctrine:doctrine_sacraments_absent
+	}
+}
+
+pam_reaffirm_doctrine_send_option_selected_trigger = {
+	OR = {
+		scope:doctrine_monogamy = yes
+		scope:doctrine_polygamy = yes
+		scope:doctrine_concubines = yes
+
+		scope:doctrine_divorce_disallowed = yes
+		scope:doctrine_divorce_approval = yes
+		scope:doctrine_divorce_allowed = yes
+
+		scope:doctrine_bastardry_none = yes
+		scope:doctrine_bastardry_legitimization = yes
+		scope:doctrine_bastardry_all = yes
+
+		scope:doctrine_homosexuality_crime = yes
+		scope:doctrine_homosexuality_shunned = yes
+		scope:doctrine_homosexuality_accepted = yes
+
+		scope:doctrine_deviancy_crime = yes
+		scope:doctrine_deviancy_shunned = yes
+		scope:doctrine_deviancy_accepted = yes
+		scope:doctrine_deviancy_virtuous = yes
+
+		scope:doctrine_adultery_men_crime = yes
+		scope:doctrine_adultery_men_shunned = yes
+		scope:doctrine_adultery_men_accepted = yes
+
+		scope:doctrine_adultery_women_crime = yes
+		scope:doctrine_adultery_women_shunned = yes
+		scope:doctrine_adultery_women_accepted = yes
+
+		scope:doctrine_kinslaying_any_dynasty_member_crime = yes
+		scope:doctrine_kinslaying_extended_family_crime = yes
+		scope:doctrine_kinslaying_close_kin_crime = yes
+		scope:doctrine_kinslaying_shunned = yes
+		scope:doctrine_kinslaying_accepted = yes
+
+		scope:doctrine_witchcraft_crime = yes
+		scope:doctrine_witchcraft_shunned = yes
+		scope:doctrine_witchcraft_accepted = yes
+		scope:doctrine_witchcraft_virtuous = yes
+
+		scope:doctrine_gender_male_dominated = yes
+		scope:doctrine_gender_equal = yes
+		scope:doctrine_gender_female_dominated = yes
+
+		scope:doctrine_consanguinity_dynastic = yes
+		scope:doctrine_consanguinity_restricted = yes
+		scope:doctrine_consanguinity_cousins = yes
+		scope:doctrine_consanguinity_aunt_nephew_and_uncle_niece = yes
+		scope:doctrine_consanguinity_unrestricted = yes
+
+		scope:doctrine_pluralism_fundamentalist = yes
+		scope:doctrine_pluralism_righteous = yes
+		scope:doctrine_pluralism_pluralistic = yes
+
+		scope:doctrine_theocracy_temporal = yes
+		scope:doctrine_theocracy_lay_clergy = yes
+
+		scope:doctrine_no_head = yes
+		scope:doctrine_spiritual_head = yes
+		scope:doctrine_temporal_head = yes
+
+		scope:doctrine_clerical_function_taxation = yes
+		scope:doctrine_clerical_function_alms_and_pacification = yes
+		scope:doctrine_clerical_function_recruitment = yes
+
+		scope:doctrine_clerical_gender_male_only = yes
+		scope:doctrine_clerical_gender_either = yes
+		scope:doctrine_clerical_gender_female_only = yes
+
+		scope:doctrine_clerical_marriage_allowed = yes
+		scope:doctrine_clerical_marriage_disallowed = yes
+
+		scope:doctrine_clerical_succession_temporal_appointment = yes
+		scope:doctrine_clerical_succession_spiritual_appointment = yes
+		scope:doctrine_clerical_succession_temporal_fixed_appointment = yes
+		scope:doctrine_clerical_succession_spiritual_fixed_appointment = yes
+		scope:doctrine_clerical_succession_conditional = yes
+
+		scope:doctrine_pilgrimage_forbidden = yes
+		scope:doctrine_pilgrimage_encouraged = yes
+		scope:doctrine_pilgrimage_local_rites = yes
+		scope:doctrine_pilgrimage_mandatory = yes
+		scope:doctrine_pilgrimage_mandatory_hajj = yes
+
+		scope:doctrine_funeral_stoic = yes
+		scope:doctrine_funeral_bewailment = yes
+		scope:doctrine_funeral_cremation = yes
+		scope:doctrine_funeral_sky_burial = yes
+		scope:doctrine_funeral_mummification = yes
+		scope:doctrine_family_rites = yes
+
+		scope:doctrine_no_anointment = yes
+		scope:doctrine_anointment_permitted = yes
+		scope:doctrine_imperial_anointment = yes
+
+		scope:doctrine_monotheist = yes
+		scope:doctrine_polytheist = yes
+
+		scope:doctrine_monasticism_encouraged = yes
+		scope:doctrine_monasticism_accepted = yes
+		scope:doctrine_monasticism_sufi = yes
+		scope:doctrine_monasticism_absent = yes
+		scope:doctrine_monasticism_forbidden = yes
+
+		scope:doctrine_sacraments_central = yes
+		scope:doctrine_sacraments_absent = yes
+	}
+}

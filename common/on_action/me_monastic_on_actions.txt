@@ -1,0 +1,72 @@
+﻿# Vanilla's on_building_completed already has an 'effect', and the game only uses the most recent
+# 'effect' when several are defined (see error.log), so a second 'effect' here would be ignored.
+# Child on_actions are run separately, so the logic lives in one.
+# Mirrors the vanilla "Created Monastic church holding" block in province_on_actions.txt, plus one
+# extra step: the temple barony is taken back from the generated (mandala) baron before the
+# order is created.
+# root = province in which the building was completed
+on_building_completed = {
+	on_actions = {
+		me_sufi_monastic_building_completed
+	}
+}
+
+me_sufi_monastic_building_completed = {
+	effect = {
+		if = {
+			limit = {
+				has_variable = me_monastic_order_capital
+				has_building = temple_01
+				county.holder ?= {
+					faith = root.var:me_monastic_order_capital
+				}
+			}
+			county.holder = {
+				save_scope_as = founder
+			}
+			root.barony = { save_scope_as = barony }
+
+			# create_holy_order needs the barony held by the founder, who must hold other titles
+			scope:barony = {
+				if = {
+					limit = { holder != scope:founder }
+					holder = { save_scope_as = temple_old_holder }
+					scope:founder = { get_title = prev }
+				}
+			}
+
+			scope:founder = {
+				create_character = {
+					template = monastic_order_leader_character
+					location = scope:barony.title_province
+					save_scope_as = leader
+				}
+				scope:leader = {
+					add_character_flag = {
+						flag = temp_monastic_leader
+						days = 5
+					}
+				}
+				create_holy_order_neutral_effect = {
+					LEADER = scope:leader
+					CAPITAL = scope:barony
+					NEW_HO_SCOPE = new_holy_order
+					FOUNDER = scope:founder
+					ORDER_TYPE = monastic
+				}
+				scope:leader = {
+					every_courtier = {
+						add_trait = devoted
+					}
+				}
+				#Choose a tenet and a leader
+				trigger_event = holy_order.2010
+				add_achievement_global_variable_effect = {
+					VARIABLE = holy_order_give_a_dog_a_bone_achievement
+					VALUE = yes
+				}
+			}
+			remove_variable = me_monastic_order_capital
+		}
+	}
+}

@@ -10,14 +10,7 @@ mend_the_ibadi_schism_decision = {
 	ai_check_interval = 120
 
 	is_shown = {
-		# 1.20: the Ibadi and Wahbi are Rites of the one Ibadi faith; the schism is the two rival Imamates.
-		NOT = { has_global_variable = me_ibadi_schism_mended }
-		faith = faith:ibadi
-		OR = {
-			has_title = title:d_ibadi
-			has_title = title:d_wahbiya
-			highest_held_title_tier > 3
-		}
+		always = no
 	}
 
 	is_valid = {
@@ -48,8 +41,8 @@ mend_the_ibadi_schism_decision = {
 				NOT = { exists = title:d_ibadi.holder }
 			}
 		}
-		capital_province.county = { prosperity_level >= 25 }
-		highest_held_title_tier > 3 #Only Kings and Emperors
+		capital_province.county = { prosperity_level >= 20 }
+		highest_held_title_tier >= 3 #Only Kings and Emperors
 		piety_level >= high_piety_level
 	}
 

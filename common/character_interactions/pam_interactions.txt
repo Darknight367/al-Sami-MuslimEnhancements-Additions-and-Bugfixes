@@ -19765,6 +19765,17 @@ pam_reaffirm_doctrine_interaction = {
 						scope:actor.rite = {
 							has_different_doctrine_with_rite_trigger = {
 								RITE = scope:recipient.rite
+								DOCTRINE = doctrine_monasticism_sufi
+							}
+						}
+					}
+					doctrine:doctrine_monasticism_sufi = { save_scope_as = pam_reaffirm_doctrine }
+				}
+				1 = {
+					trigger = {
+						scope:actor.rite = {
+							has_different_doctrine_with_rite_trigger = {
+								RITE = scope:recipient.rite
 								DOCTRINE = doctrine_monasticism_absent
 							}
 						}
@@ -19911,6 +19922,7 @@ pam_reaffirm_doctrine_interaction = {
 
 				scope:doctrine_monasticism_encouraged = { doctrine:doctrine_monasticism_encouraged = { save_scope_as = pam_reaffirm_doctrine } }
 				scope:doctrine_monasticism_accepted = { doctrine:doctrine_monasticism_accepted = { save_scope_as = pam_reaffirm_doctrine } }
+				scope:doctrine_monasticism_sufi = { doctrine:doctrine_monasticism_sufi = { save_scope_as = pam_reaffirm_doctrine } }
 				scope:doctrine_monasticism_absent = { doctrine:doctrine_monasticism_absent = { save_scope_as = pam_reaffirm_doctrine } }
 				scope:doctrine_monasticism_forbidden = { doctrine:doctrine_monasticism_forbidden = { save_scope_as = pam_reaffirm_doctrine } }
 
@@ -21244,6 +21256,21 @@ pam_reaffirm_doctrine_interaction = {
 			}
 			flag = doctrine_monasticism_accepted
 			localization = doctrine_monasticism_accepted_descriptive_name
+		}
+		send_option = {
+			is_shown = {
+				scope:actor.rite = {
+					has_different_doctrine_with_rite_trigger = {
+						RITE = scope:recipient.rite
+						DOCTRINE = doctrine_monasticism_sufi
+					}
+				}
+			}
+			is_valid = {
+				pam_reaffirm_doctrine_send_option_valid_trigger = { DOCTRINE = doctrine_monasticism_sufi }
+			}
+			flag = doctrine_monasticism_sufi
+			localization = doctrine_monasticism_sufi_descriptive_name
 		}
 		send_option = {
 			is_shown = {

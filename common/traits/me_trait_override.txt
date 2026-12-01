@@ -174,6 +174,21 @@ devoted = {
 
 	ai_sociability = very_low_negative_ai_value
 
+	### al-Sami's icon addition ###
+	icon = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = devoted.dds
+			}
+			triggered_desc = {
+				trigger = { faith = { religion_tag = islam_religion } }
+				desc = sufi.dds
+			}
+			desc = devoted.dds
+		}
+	}
+
 	name = {
 		first_valid = {
 			triggered_desc = {
@@ -186,6 +201,7 @@ devoted = {
 					faith.religion ?= religion:islam_religion
 					is_adult = no
 				}
+
 				desc = trait_devoted_islam_child
 			}
 			triggered_desc = {
@@ -207,7 +223,6 @@ devoted = {
 					culture ?= {
 						OR = {
 							has_cultural_pillar = heritage_berber
-							has_cultural_pillar = heritage_iberian
 						}
 					}
 					is_female = no
@@ -220,7 +235,6 @@ devoted = {
 					culture ?= {
 						OR = {
 							has_cultural_pillar = heritage_berber
-							has_cultural_pillar = heritage_iberian
 						}
 					}
 					is_female = yes
@@ -239,7 +253,7 @@ devoted = {
 							has_cultural_pillar = heritage_akan
 							has_cultural_pillar = heritage_central_african
 						}
-					}
+					}				
 				}
 				desc = trait_devoted_islam_sudani
 			}
@@ -280,6 +294,7 @@ devoted = {
 							has_cultural_pillar = heritage_dravidian
 							has_cultural_pillar = heritage_malayic
 							has_cultural_pillar = heritage_austronesian
+							has_cultural_pillar = heritage_iberian
 						}
 					}
 					is_female = yes
@@ -287,7 +302,9 @@ devoted = {
 				desc = trait_devoted_islam_arabic_female
 			}
 			triggered_desc = { # every other Muslim
-				trigger = { faith.religion ?= religion:islam_religion }
+				trigger = { 
+					faith.religion ?= religion:islam_religion 
+				}
 				desc = trait_devoted_islam
 			}
 			### End of ME Addition ###
@@ -419,7 +436,9 @@ devoted = {
 				desc = trait_devoted_islam_child_character_desc
 			}
 			triggered_desc = {
-				trigger = { faith.religion ?= religion:islam_religion }
+				trigger = { 
+					faith.religion ?= religion:islam_religion 
+				}
 				desc = trait_devoted_islam_character_desc
 			}
 			### End of ME Addition ###
@@ -488,4 +507,379 @@ order_member = {
 	ai_honor = 5
 	ai_greed = -10
 	flag = gnostic_learning_piety_trait
+}
+
+### al-Sami's Addition Localisation and trait image specific for Muslims ##
+# Scholar trait - how much do you know about the scriptures?
+
+lifestyle_scholar = {
+	icon = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = lifestyle_scholar.dds
+			}
+			triggered_desc = {
+				trigger = { faith = { religion_tag = christianity_religion } }
+				desc = lifestyle_scholar_christian.dds
+			}
+			triggered_desc = {
+				trigger = { faith = { religion_tag = islam_religion } }
+				desc = lifestyle_scholar_islam.dds
+			}
+			desc = lifestyle_scholar.dds
+		}
+	}
+	minimum_age = 16
+	category = fame
+	flag = trait_can_be_replaced
+
+	learning = 1
+
+	monthly_lifestyle_xp_gain_mult = 0.05
+	trade_category_books_xp_gain_mult = 0.1
+
+	ruler_designer_cost = 15
+	
+	rite_modifier = {
+		parameter = scholasticism_is_holy
+		monthly_piety_gain_mult = 0.1
+		zealot_opinion = 10
+		learning = 1
+	}
+	
+	track = {
+		20 = {
+			trade_category_books_xp_gain_mult = 0.025
+			monthly_lifestyle_xp_gain_mult = 0.025
+			rite_modifier = {
+				parameter = scholasticism_is_holy
+				monthly_piety_gain_mult = 0.1
+				zealot_opinion = 10
+				learning = 1
+			}
+		}
+		40 = {
+			trade_category_books_xp_gain_mult = 0.025
+			monthly_lifestyle_xp_gain_mult = 0.025
+			clergy_opinion = 5
+			rite_modifier = {
+				parameter = scholasticism_is_holy
+				monthly_piety_gain_mult = 0.1
+				zealot_opinion = 10
+				learning = 1
+			}
+		}
+		60 = {
+			trade_category_books_xp_gain_mult = 0.025
+			monthly_lifestyle_xp_gain_mult = 0.025
+			clergy_opinion = 5
+			rite_modifier = {
+				parameter = scholasticism_is_holy
+				monthly_piety_gain_mult = 0.1
+				zealot_opinion = 10
+				learning = 1
+			}
+		}
+		80 = {
+			trade_category_books_xp_gain_mult = 0.025
+			learning = 1
+			monthly_lifestyle_xp_gain_mult = 0.05
+			clergy_opinion = 5
+			rite_modifier = {
+				parameter = scholasticism_is_holy
+				monthly_piety_gain_mult = 0.1
+				zealot_opinion = 10
+				learning = 1
+			}
+		}
+		100 = {
+			learning = 1
+			monthly_lifestyle_xp_gain_mult = 0.075
+			clergy_opinion = 5
+			rite_modifier = {
+				parameter = scholasticism_is_holy
+				monthly_piety_gain_mult = 0.1
+				zealot_opinion = 10
+				learning = 1
+			}
+		}
+	}
+
+
+	# Loc
+	name = {
+		first_valid = {
+			# Mujtahid
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value = 100
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_5
+			}
+			# Allamah
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 80
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_4
+			}
+			# Mufassir
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 60
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_3
+			}
+			# Faqih
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 40
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_2
+			}
+			# Mubtadi'
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 20
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_1
+			}
+			# Divine Interpreter
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value = 100
+					}
+				}
+				desc = trait_lifestyle_scholar_5
+			}
+			# Scholarly Eminence
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 80
+					}
+				}
+				desc = trait_lifestyle_scholar_4
+			}
+			# Doctor of Scripture
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 60
+					}
+				}
+				desc = trait_lifestyle_scholar_3
+			}
+			# Exegete
+			triggered_desc = {
+				trigger = { 
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 40
+					}
+				}
+				desc = trait_lifestyle_scholar_2
+			}
+			# Initiate
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 20
+					}
+				}
+				desc = trait_lifestyle_scholar_1
+			}
+			# Talib al-Ilm
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 0
+					}
+				}
+				desc = trait_lifestyle_scholar_islam
+			}
+			# Scholar
+			desc = trait_lifestyle_scholar
+		}
+	}
+
+	# Loc
+	desc = {
+		first_valid = {
+			# The trait can never go higher than the first level if it's not assigned to a character
+			triggered_desc = {
+				trigger = { 
+					NOT = { exists = this } 
+				}
+			}
+			# Mujtahid
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value = 100
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_5_desc
+			}
+			# Allamah
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 80
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_4_desc
+			}
+			# Mufassir
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 60
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_3_desc
+			}
+			# Faqih
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 40
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_2_desc
+			}
+			# Mubtadi'
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 20
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_1_desc
+			}
+			# Divine Interpreter
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value = 100
+					}
+				}
+				desc = trait_lifestyle_scholar_5_desc
+			}
+			# Scholastic Eminence 
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 80
+					}
+				}
+				desc = trait_lifestyle_scholar_4_desc
+			}
+			# Doctor of Scripture
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 60
+					}
+				}
+				desc = trait_lifestyle_scholar_3_desc
+			}
+			# Exegete
+			triggered_desc = {
+				trigger = { 
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 40
+					}
+				}
+				desc = trait_lifestyle_scholar_2_desc
+			}
+			# Initiate
+			triggered_desc = {
+				trigger = { 
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 20
+					}
+				}
+				desc = trait_lifestyle_scholar_1_desc
+			}
+			# Talib al-Ilm
+			triggered_desc = {
+				trigger = {
+					exists = this
+					faith = { religion_tag = islam_religion }
+					has_trait_xp = {
+						trait = lifestyle_scholar
+						value >= 0
+					}
+				}
+				desc = trait_lifestyle_scholar_islam_desc
+			}
+			# Scholar
+			desc = trait_lifestyle_scholar_desc
+		}
+	}
 }

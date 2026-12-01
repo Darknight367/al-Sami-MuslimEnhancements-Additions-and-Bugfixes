@@ -1,0 +1,197 @@
+﻿# Found a Monastic Order
+# by Jason Cantalini 
+create_holy_order_monastic_decision = {
+	picture = {
+		trigger = {
+			culture = { has_graphical_east_asia_culture_group_trigger = yes }
+		}
+		reference = "gfx/interface/illustrations/holding_types/tgp_chinese_pagoda.dds"
+	}
+	picture = {
+		trigger = {
+			culture = { has_graphical_india_culture_group_trigger = yes }
+		}
+		reference = "gfx/interface/illustrations/holding_types/tgp_castle_se_asia.dds"
+	}
+	picture = {
+		trigger = {
+			culture = { has_graphical_mena_culture_group_trigger = yes }
+		}
+		reference = "gfx/interface/illustrations/holding_types/temple_islamic.dds"
+	}
+	picture = {
+		trigger = {
+			culture = { has_graphical_iranian_culture_group_trigger = yes }
+		}
+		reference = "gfx/interface/illustrations/holding_types/temple_islamic.dds"
+	}
+	picture = {
+		trigger = {
+			culture = { has_graphical_iberian_culture_group_trigger = yes }
+		}
+		reference = "gfx/interface/illustrations/holding_types/fp2_temple_iberian_islamic.dds"
+	}
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/pam_pre-romanesque_church_exterior.dds"
+	}
+	decision_group_type = realm
+	sort_order = 30
+
+	ai_goal = yes
+
+	cooldown = { years = 10 }
+
+	is_shown = {
+		is_landed = yes
+		highest_held_title_tier >= tier_duchy
+		faith ?= {
+			faith_has_monasticism_trigger = yes
+			NOT = {
+				any_faith_holy_order = {
+					#Can be military patron and found monastic order
+					leader ?= {
+						government_has_flag = government_is_monastic_holy_order
+					}
+					holy_order_patron ?= root
+				}
+			}
+			
+		}
+	}
+	
+	cost = {
+		gold = {
+			value = 0
+			if = {
+				limit = {
+					has_treasury = no
+				}
+				add = monastic_order_gold_cost
+			}
+		}
+		treasury = {
+			value = 0
+			if = {
+				limit = {
+					has_treasury = yes
+				}
+				add = monastic_order_gold_cost
+			}
+		}
+		piety = {
+			value = monastic_order_piety_cost
+		}
+	}
+
+	widget = {
+		controller = select_county_title_in_realm
+
+		title_valid = {
+			trigger_if = {
+				limit = { exists = this }
+				county_is_valid_for_monastic_lease_trigger = { CHARACTER = scope:ruler }
+			}
+			trigger_else = {
+				custom_description = {
+					text = "has_holy_order_county_selected"
+					always = no
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+	is_valid = {
+
+		custom_tooltip = {
+			text = has_temple_for_monastic_tt
+			save_temporary_scope_as = root_temp
+			any_held_county = {
+				county_is_valid_for_monastic_lease_trigger = { CHARACTER = root }
+			}
+		}
+		trigger_if = {
+			limit = {
+				has_pam_dlc_trigger = yes
+			}
+			OR = {
+				custom_tooltip = {
+					text = government_is_theocracy
+					government_has_flag = government_is_theocracy
+				}
+				custom_tooltip = {
+					text = has_clerical_puppet_tt
+					OR = {
+						exists = root.puppet:theological_agent_puppet
+						exists = root.puppet:external_theological_agent_puppet
+					}
+				}
+				rite = { rite_has_doctrine = doctrine_monasticism_sufi }
+			}
+		}
+		
+		trigger_if = {
+			limit = {
+				is_ai = yes
+			}
+			piety_level >= 1
+		}
+		trigger_else = {
+			piety_level >= 3
+		}
+	}
+
+	effect = {
+		create_monastic_decision_effect = yes
+	}
+	
+	ai_potential = {
+		highest_held_title_tier >= tier_duchy
+		is_playable_character = yes
+		is_at_war = no
+		piety_level >= 1
+		trigger_if = {
+			limit = {
+				has_pam_dlc_trigger = yes
+			}
+			OR = {
+				government_has_flag = government_is_theocracy
+				exists = root.puppet:theological_agent_puppet
+				exists = root.puppet:external_theological_agent_puppet
+				rite = { rite_has_doctrine = doctrine_monasticism_sufi }
+			}
+		}
+		faith ?= { faith_has_monasticism_trigger = yes }
+		is_available_adult = yes
+		any_held_county = {
+			county_is_valid_for_monastic_lease_trigger = { CHARACTER = root }
+		}
+	}
+
+	ai_will_do = {
+		base = 200
+		modifier = {
+			add = {
+				faith = {
+					# Don't create more than 20 monastic orders for a faith
+					every_faith_holy_order = {
+						subtract = 10
+					}
+				}
+			}
+		}
+		modifier = {
+			government_has_flag = government_is_mandala
+			add = -150
+		}
+		modifier = {
+			gold <= monastic_order_gold_cost
+			piety <= monastic_order_piety_cost
+			factor = 0
+		}
+	}
+}

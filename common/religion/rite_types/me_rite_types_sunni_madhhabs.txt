@@ -24,6 +24,7 @@ hanafi = { # Hanafi madhhab, prominent Sunni
 		doctrine_temporal_head
 		islam_secondary_group_sunni_orthodox_doctrine # Sunni - Orthodox
 		special_doctrine_jizya
+		doctrine_monasticism_sufi
 	}
 }
 
@@ -47,6 +48,7 @@ hanbali = { # Hanbali madhhab
 		doctrine_pluralism_fundamentalist
 		islam_secondary_group_sunni_orthodox_doctrine # Sunni - Orthodox
 		special_doctrine_jizya
+		doctrine_monasticism_sufi
 	}
 }
 
@@ -70,6 +72,7 @@ maliki = { # Maliki madhhab
 		doctrine_pluralism_pluralistic
 		islam_secondary_group_sunni_orthodox_doctrine # Sunni - Orthodox
 		special_doctrine_jizya
+		doctrine_monasticism_sufi
 	}
 }
 
@@ -93,5 +96,6 @@ shafii = { # Shafi'i madhhab
 		doctrine_temporal_head
 		islam_secondary_group_sunni_orthodox_doctrine # Sunni - Orthodox
 		special_doctrine_jizya
+		doctrine_monasticism_sufi
 	}
 }

@@ -1,0 +1,86 @@
+﻿# Shared conditions for the Sufi order-name definitions.
+# Used inside holy order definition triggers: scope:founder and scope:leader must exist.
+
+# Applies to every Sufi order name.
+me_sufi_order_base_trigger = {
+	trigger_if = {
+		limit = {
+			scope:founder = {
+				has_variable = monastic_game_start_founder
+			}
+		}
+		always = no
+	}
+	trigger_else = {
+		scope:founder = {
+			religion = religion:islam_religion
+		}
+	}
+}
+
+# Only for the culture-based names (Darvishan, Sufis, etc.): one such order per culture across the whole religion, so two faiths of Islam don't each get a "Tajik Darvishan".
+# School / Circle names are not subject to this, since each is tied to its own place.
+me_sufi_order_unique_culture_trigger = {
+	NOT = {
+		scope:founder.religion = {
+			any_faith = {
+				any_faith_holy_order = {
+					title = {
+						has_variable = culture_sufis
+						var:culture_sufis = scope:founder.culture
+					}
+				}
+			}
+		}
+	}
+}
+
+# Founder qualifies for the personal-name orders ([Founder]iyya / Companions of [Founder]).
+me_sufi_scholar_founder_trigger = {
+	scope:founder = {
+		piety_level >= 5 # Religious Icon
+		OR = {
+			has_trait = education_learning_5
+			has_trait = lifestyle_mystic
+			has_trait = theologian
+			has_trait = erudite
+			has_trait = hafidh
+		}
+	}
+}
+
+# Only one [Founder]iyya order per first name across the whole religion. Cultural name equivalents i.e Husayn/Hosayn count as the same name
+me_sufi_iyya_unique_trigger = {
+	NOT = {
+		scope:founder.religion = {
+			any_faith = {
+				any_faith_holy_order = {
+					title = {
+						has_variable = me_sufi_iyya_founder
+						var:me_sufi_iyya_founder = {
+							has_first_name = { character = scope:founder }
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+# Only one Companions of [Founder] order per first name across the whole religion. Cultural name equivalents i.e Husayn/Hosayn count as the same name
+me_sufi_companions_unique_trigger = {
+	NOT = {
+		scope:founder.religion = {
+			any_faith = {
+				any_faith_holy_order = {
+					title = {
+						has_variable = me_sufi_companions_founder
+						var:me_sufi_companions_founder = {
+							has_first_name = { character = scope:founder }
+						}
+					}
+				}
+			}
+		}
+	}
+}

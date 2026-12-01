@@ -1,0 +1,51 @@
+﻿doctrine_monasticism_sufi = {
+	doctrine_group_type = monasticism_group
+	index = 1
+	divergence = 1
+
+	desc = doctrine_monasticism_sufi_desc
+
+	piety_cost = {
+		value = faith_doctrine_cost_mid
+		if = {
+			limit = { rite_has_doctrine = doctrine_monasticism_sufi }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+		else_if = {
+			limit = {
+				OR = {
+					rite_has_doctrine = doctrine_monasticism_absent
+					rite_has_doctrine = doctrine_monasticism_forbidden
+					rite_has_doctrine = doctrine_monasticism_accepted
+				}
+			}
+			multiply = faith_changed_doctrine_cost_mult_two_step
+		}
+	}
+
+	parameters = {
+		take_vows_active
+	}
+
+	can_pick = {
+		religion = religion:islam_religion
+		custom_description = {
+			text = incompatible_tenet_hedonistic_trigger
+			NOT = { tenet:tenet_hedonistic = { is_in_list = selected_doctrines } }
+		}
+
+	}
+
+	clergy_modifier = {
+		popular_opinion_add_even_if_baron = 3
+	}
+
+	traits = {
+		virtues = {
+			temperate = { weight = 10 scale = 1 }
+		}
+		sins = {
+			gluttonous = { weight = 5 scale = 1 }
+		}
+	}
+}

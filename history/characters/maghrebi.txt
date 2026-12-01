@@ -350,7 +350,7 @@
 210028 = {
 	name = "Rustam" # Rustam ibn Barham, Founder of the Rustamids
 	dynasty = 808 #Rustamid
-	rite = shafii
+	rite = hanafi
 	culture = persian
 	give_nickname = nick_al_farisi
 	708.1.1 = {
@@ -398,6 +398,9 @@
 	father = 210030 # Abdul-Wahab ibn Abdul-Rahman Rustamid
 	800.1.1 = {
 		birth = "800.1.1"
+		effect = {
+			add_character_flag = antipope_flag
+		}
 	}
 	872.1.1 = {
 		death = "872.1.1"
@@ -527,7 +530,7 @@ maghrebi0005 = {
 maghrebi0006 = {
 	name = "Sawada" # Sawada ibn Salim at-Tamimi
 	dynasty = me_sawadid
-	rite = "shafii"
+	rite = "maliki"
 	culture = "maghrebi"
 
 	father = me_tamimi_001 # Salim ibn 'Aqal at-Tamīmī (exists in bedouin_me.txt)

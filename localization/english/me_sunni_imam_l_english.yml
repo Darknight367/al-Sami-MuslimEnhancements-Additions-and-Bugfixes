@@ -1,0 +1,16 @@
+﻿l_english:
+
+ #Dynasty names
+ dynn_me_sunni_kufi:0 "al-Kūfī"
+ dynn_me_sunni_asbahi:0 "al-Aṣbaḥī"
+ dynn_me_sunni_dhuhli:0 "al-Dhuhli"
+
+ #Nicknames
+ nick_me_abu_hanifa:0 "Abu Hanifa"
+ nick_me_abu_hanifa_desc:1 "[CHARACTER.GetShortUINameNoTooltipNoFormat|U] is often seen with an inkpot in his hands, so much so that the people would come to call him '$nick_me_abu_hanifa$' — Father of the Inkpot."
+
+ nick_me_al_shafii:0 "al-Shafi'i"
+ nick_me_al_shafii_desc:1 "Known for being a descendant of one of the Companions: Shafi' ibn al-Sa'ib, [CHARACTER.GetShortUINameNoTooltipNoFormat|U] is often called '$nick_me_al_shafii$' as a show of esteem."
+
+ nick_me_ibn_hanbal:0 "ibn Hanbal"
+ nick_me_ibn_hanbal_desc:1 "Due to [CHARACTER.GetShortUINamePossessiveNoTooltipNoFormat|U] grandfather's renown in generosity and hospitability as a governor of Sarakhs and his father's early death, he became closely attributed to the former and is often called '$nick_me_ibn_hanbal$' — the Son of Hanbal, rather than his father Muhammad."

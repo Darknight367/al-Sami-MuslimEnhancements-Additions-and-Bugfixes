@@ -250,6 +250,7 @@ me_sufi_abd_al_qadir = {
 	trait = honest
 	trait = diligent
 	trait = lifestyle_mystic
+	trait = sayyid
 	1078.3.1 = {
 		birth = yes
 	}
@@ -298,6 +299,7 @@ me_sufi_rifai = {
 	trait = compassionate
 	trait = patient
 	trait = lifestyle_mystic
+	trait = sayyid
 	1118.1.1 = {
 		birth = yes
 	}
@@ -469,10 +471,11 @@ me_fatima_masuma = {
 ## Founders remembered as Awliya by their own faiths
 
 me_wasil_ibn_ata = { # Wasil ibn 'Ata' al-Ghazzal, founder of the Mu'tazila; a mawla of the Banu Dabba or Banu Makhzum, his own origin is not known
-	name = "Wasil"
+	name = "Wasil ibn 'Ata'"
 	rite = mutazila
 	culture = bedouin
 	trait = education_learning_4
+	trait = lisping
 	700.1.1 = { # 80 AH, at Medina
 		birth = yes
 	}

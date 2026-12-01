@@ -1,0 +1,37 @@
+﻿l_english:
+
+ # Doctrine
+ doctrine_monasticism_sufi_name: "Sufism"
+ doctrine_monasticism_sufi_descriptive_name: "Sufi Orders"
+ doctrine_monasticism_sufi_desc: "There is no Rahbaniyya (monasticism) in Islam, but there is Tasawwuf — spiritual and ethical discipline concerned with spiritual excellence. Undertaking the path of a sufi is highly esteemed yet a perilious one, and amongst the faithful, only the most determined took the path. A seeker would delve deep to understand the faith and of God by the aid of sufi masters, often withdrawing to secluded gatherings or religious retreats where they would recite dhikr (remembrance) and ponder on the hidden meanings of creation."
+
+ # Dynamic Sufi Order Names
+ holy_order_culture_sufis: "[FOUNDER.GetCulture.GetNameNoTooltip] Sufis"
+ holy_order_culture_sufis_article: "the "
+
+ holy_order_culture_darvishan: "[FOUNDER.GetCulture.GetNameNoTooltip] Darvishān"
+ holy_order_culture_darvishan_article: "the "
+
+ holy_order_culture_murabitun: "[FOUNDER.GetCulture.GetNameNoTooltip] Murābitūn"
+ holy_order_culture_murabitun_article: "the "
+
+ holy_order_culture_wadaado: "[FOUNDER.GetCulture.GetNameNoTooltip] Wadaado"
+ holy_order_culture_wadaado_article: "the "
+
+ holy_order_culture_marabouts: "[FOUNDER.GetCulture.GetNameNoTooltip] Marabouts"
+ holy_order_culture_marabouts_article: "the "
+
+ holy_order_culture_fuqara: "[FOUNDER.GetCulture.GetNameNoTooltip] Fuqarā'"
+ holy_order_culture_fuqara_article: "the "
+
+ holy_order_school_place_name: "School of [PROVINCE.GetTitle.GetNameNoTierNoTooltip]"
+ holy_order_school_place_name_article: "the "
+
+ holy_order_circle_place_name: "Circle of [PROVINCE.GetTitle.GetNameNoTierNoTooltip]"
+ holy_order_circle_place_name_article: "the "
+
+ holy_order_founder_iyya: "[FOUNDER.GetFirstNameNoTooltip]iyya"
+ holy_order_founder_iyya_article: "the "
+
+ holy_order_companions_founder: "Companions of [FOUNDER.GetFirstNameNoTooltip]"
+ holy_order_companions_founder_article: "the "

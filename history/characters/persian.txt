@@ -1777,7 +1777,7 @@
 				name = yaqubs_ayyar_loyalists
 				men_at_arms = {
 					type = ayyar
-					stacks = 3
+					stacks = 2
 				}
 				location = province:4289 #Zaranj
 				origin = province:4289 #Zaranj
@@ -1896,7 +1896,7 @@
 extra_saffarids_1 = {
 	name = "Mahan" #Father of the Dynasty
 	dynasty = 812 #Saffarid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "persian"
 	760.1.1 = {
 		birth = yes
@@ -1909,7 +1909,7 @@ extra_saffarids_1 = {
 extra_saffarids_2 = {
 	name = "Hatim"
 	dynasty = 812 #Saffarid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "persian"
 	father = extra_saffarids_1
 	782.1.1 = {
@@ -3056,7 +3056,7 @@ saffarid_06 = {
 188629 = {
 	name = "Khuzaymah"
 	dynasty_house = house_me_handhali # al-Handhali - Banu Tamim
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 
 	father = me_tamimi_024
@@ -3071,7 +3071,7 @@ saffarid_06 = {
 	# Important Abbasid revolutionary, governor of Khorasan at times
 	name = "Khazim"
 	dynasty_house = house_me_handhali # al-Handhali - Banu Tamim
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188629
 	trait = education_martial_4
@@ -3211,7 +3211,7 @@ saffarid_06 = {
 		birth = yes
 	}
 	730.1.1 = {
-		rite = "shafii"
+		rite = "maliki"
 	}
 	740.1.1 = {
 		death = yes
@@ -3228,7 +3228,7 @@ saffarid_06 = {
 		birth = yes
 	}
 	730.1.1 = {
-		rite = "shafii"
+		rite = "maliki"
 	}
 	782.1.1 = {
 		death = yes
@@ -3238,7 +3238,7 @@ saffarid_06 = {
 188644 = {
 	name = "Yahya"
 	dynasty = 1042125 # Barmakid
-	rite = "shafii"
+	rite = "mutazila"
 	culture = "persian"
 	father = 188643
 	740.1.1 = {
@@ -3252,7 +3252,7 @@ saffarid_06 = {
 188645 = {
 	name = "Fadl"
 	dynasty = 1042125 # Barmakid
-	rite = "shafii"
+	rite = "mutazila"
 	culture = "persian"
 	father = 188644
 	766.2.1 = {
@@ -3314,7 +3314,7 @@ saffarid_06 = {
 188652 = {
 	name = "Ibrahim" # Ibrahim ibn Khazim ibn Khuzaymah, Governor of Jazirah
 	dynasty_house = house_me_handhali # al-Handhali - Banu Tamim
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188630
 	trait = education_martial_3
@@ -6103,28 +6103,28 @@ extra_persians_10 = { #pre-1066 son of Nizam al-Mulk
 		effect = {
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 200
+				levies = 100
 				men_at_arms = {
 					type = horse_archers
-					stacks = 2
+					stacks = 1
 				}
 				men_at_arms = {
 					type = light_horsemen
-					stacks = 2
+					stacks = 1
 				}
 				location = province:4504
 				origin = province:4504
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 200
+				levies = 100
 				men_at_arms = {
 					type = horse_archers
-					stacks = 2
+					stacks = 1
 				}
 				men_at_arms = {
 					type = light_horsemen
-					stacks = 2
+					stacks = 1
 				}
 				location = province:4504
 				origin = province:4504

@@ -1,0 +1,2 @@
+﻿l_english:
+ trait_track_lifestyle_scholar_desc: "The divinity gives knowledge generously to all without reproach.\n\n#weak This [trait|E] can be levelled by attending an [GetActivityType( 'activity_ecumenical_council').GetName], completing an [GetActivityType( 'activity_adult_education').GetName], or going on a [GetActivityType( 'activity_pilgrimage').GetName].\n\nAt Level 2, the [trait|E] grants the ability to modify and create new [rite|E].\n\nAt Level 3, the [trait|E] begins granting immunity to the [ecclesiastic_transfer_land_interaction|E] [interaction|E].#!"

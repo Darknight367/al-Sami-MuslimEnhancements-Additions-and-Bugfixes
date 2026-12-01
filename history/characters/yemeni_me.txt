@@ -19,7 +19,7 @@ me_ziyadid_001 = { # Ziyad 'Ibn Abihi', his true ancestery is disputed but he wa
 	name = "Ziyad"
 	dynasty = 1042165 # Ziyadid
 	give_nickname = nick_ibn_abihi # Ibn Abihi (The Son of his Father) 
-	rite = "shafii"
+	rite = "sahabah"
 	culture = "bedouin"
 	trait = disputed_heritage
 #	trait = legitimized_bastard
@@ -52,7 +52,7 @@ me_ziyadid_002 = {
 me_ziyadid_003 = {
 	name = "Ubayd-Allah" # Also known as Abdullah
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -69,7 +69,7 @@ me_ziyadid_003 = {
 me_ziyadid_004 = {
 	name = "Abd_ar-Rahman"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -84,7 +84,7 @@ me_ziyadid_004 = {
 me_ziyadid_005 = {
 	name = "Abbad"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -99,7 +99,7 @@ me_ziyadid_005 = {
 me_ziyadid_006 = {
 	name = "Salm"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -114,7 +114,7 @@ me_ziyadid_006 = {
 me_ziyadid_007 = {
 	name = "Muslim"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -131,7 +131,7 @@ me_ziyadid_007 = {
 me_ziyadid_008 = {
 	name = "Yazid"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -148,7 +148,7 @@ me_ziyadid_008 = {
 me_ziyadid_009 = {
 	name = "Muharib"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_006 # Salm ibn Ziyad ibn Abihi
@@ -178,7 +178,7 @@ me_ziyadid_010 = { # A Basra based historian and grandson of Salim
 me_ziyadid_011 = { 
 	name = "Abdullah"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi
@@ -193,7 +193,7 @@ me_ziyadid_011 = {
 me_ziyadid_012 = { 
 	name = "Ziyad"
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "maliki"
 	culture = "bedouin"
 	
 	father = me_ziyadid_011 # Abdullah ibn Ziyad ibn Abihi
@@ -209,7 +209,7 @@ me_ziyadid_013 = {
 	name = "Ramlah"
 	female = yes
 	dynasty = 1042165 # Ziyadid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	
 	father = me_ziyadid_001 # Ziyad ibn Abihi

@@ -1679,7 +1679,7 @@
 	name = "Abbas" # Muhammad's paternal half-uncle
 	dynasty_house = house_abbasid
 	sexuality = heterosexual
-	rite = tabiun
+	rite = sahabah
 	culture = "bedouin"
 	father = 33924
 	trait = brave
@@ -1709,11 +1709,21 @@
 	name = "Abdullah"
 	dynasty_house = house_abbasid
 	trait = quraysh
-	rite = "hanafi"
+	trait = hafidh
+	rite = "sahabah"
 	culture = "bedouin"
 	father = 33900
 	618.1.1 = {
 		birth = "618.1.1"
+	}
+	623.1.1 = {
+		effect = { # He was a Hafidh, foremost of the Mufassir, and was known for his reverance of the Qur'an
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 100
+			}
+		}
 	}
 	687.1.1 = {
 		death = "687.1.1"
@@ -1738,7 +1748,7 @@
 33910 = {
 	name = "Abu_Talib" # Muhammad's paternal uncle
 	dynasty_house = house_me_banu_hashim
-	rite = tabiun
+	rite = sahabah
 	sexuality = heterosexual
 	culture = "bedouin"
 	trait = quraysh
@@ -1838,6 +1848,7 @@
 			me_wali_revered_by_effect = { FAITH = qarmatian }
 			me_wali_revered_by_effect = { FAITH = druze }
 			me_wali_revered_by_effect = { FAITH = zayidi }
+			me_wali_revered_by_effect = { FAITH = mutazila }
 		}
 	}
 }
@@ -2229,6 +2240,7 @@
 			me_wali_revered_by_effect = { FAITH = najdat }
 			me_wali_revered_by_effect = { FAITH = sufri }
 			me_wali_revered_by_effect = { FAITH = quranist }
+			me_wali_revered_by_effect = { FAITH = mutazila }
 		}
 	}
 }
@@ -2415,11 +2427,25 @@
 	rite = tabiun
 	culture = "bedouin"
 	trait = sayyid
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = education_learning_4
+	trait = hafidh
 
 	father = 33927 # al-Hassan al-Muthanna
 	mother = me_hashimid_018 # Fatimah bint al-Husayn (exists in bedouin_me.txt)
 	690.1.1 = {
 		birth = yes
+	}
+	700.1.1 = {
+		effect = {
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 100
+			}
+		}
 	}
 	765.1.1 = {
 		death = {
@@ -5574,6 +5600,7 @@
 			me_wali_revered_by_effect = { FAITH = kharijite }
 			me_wali_revered_by_effect = { FAITH = najdat }
 			me_wali_revered_by_effect = { FAITH = sufri }
+			me_wali_revered_by_effect = { FAITH = mutazila }
 		}
 	}
 }
@@ -5613,6 +5640,7 @@
 			me_wali_revered_by_effect = { FAITH = kharijite }
 			me_wali_revered_by_effect = { FAITH = najdat }
 			me_wali_revered_by_effect = { FAITH = sufri }
+			me_wali_revered_by_effect = { FAITH = mutazila }
 		}
 	}
 }
@@ -5723,6 +5751,7 @@
 			}
 			me_wali_revered_by_effect = { FAITH = sunni }
 			me_wali_revered_by_effect = { FAITH = masmudi }
+			me_wali_revered_by_effect = { FAITH = mutazila }
 		}
 	}
 }
@@ -6301,7 +6330,7 @@
 163045 = {
 	name = "Muhammad" #Muhammadite Imam
 	dynasty = 589
-	rite = "ismaili"
+	rite = "imami"
 	culture = "bedouin"
 	father = 163025
 	trait = sayyid
@@ -6344,14 +6373,14 @@
 		effect = {
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 400
+				levies = 200
 				men_at_arms = {
 					type = mubarizun
-					stacks = 4
+					stacks = 2
 				}
 				men_at_arms = {
 					type = onager
-					stacks = 2
+					stacks = 1
 				}
 				location = province:2636
 				origin = province:4594
@@ -6359,14 +6388,14 @@
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 400
+				levies = 200
 				men_at_arms = {
 					type = mubarizun
-					stacks = 4
+					stacks = 2
 				}
 				men_at_arms = {
 					type = onager
-					stacks = 2
+					stacks = 1
 				}
 				location = province:2636
 				origin = province:4594
@@ -6374,14 +6403,14 @@
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 400
+				levies = 200
 				men_at_arms = {
 					type = mubarizun
-					stacks = 4
+					stacks = 2
 				}
 				men_at_arms = {
 					type = onager
-					stacks = 2
+					stacks = 1
 				}
 				location = province:2636
 				origin = province:4594
@@ -6717,7 +6746,7 @@
 	diplomacy = 6
 	intrigue = 5
 	stewardship = 7
-	rite = "shafii"
+	rite = "sahabah"
 	culture = "bedouin"
 
 	father = me_hawazin_006
@@ -6735,7 +6764,7 @@
 	diplomacy = 6
 	intrigue = 5
 	stewardship = 7
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	father = 159376
 
@@ -6915,7 +6944,7 @@
 	diplomacy = 6
 	intrigue = 5
 	stewardship = 7
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	father = 159377
 
@@ -7835,7 +7864,7 @@
 188533 = {
 	name = "Hisham"
 	dynasty = 1042127 # Banu Taghlib
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188536
 	730.1.1 = {
@@ -7849,7 +7878,7 @@
 188534 = {
 	name = "Sufyah"
 	dynasty = 1042127 # Banu Taghlib
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188536
 	732.1.1 = {
@@ -7863,7 +7892,7 @@
 188535 = {
 	name = "Bistam"
 	dynasty = 1042127 # Banu Taghlib
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188536
 	735.1.1 = {
@@ -7877,7 +7906,7 @@
 188536 = {
 	name = "_Amr"
 	dynasty = 1042127 # Banu Taghlib
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 
 	father = me_taghlib_077
@@ -8164,7 +8193,7 @@
 188612 = {
 	name = "Qutham" # governor of Yamamah
 	dynasty_house = house_abbasid
-	rite = "hanafi"
+	rite = "maliki"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188611
@@ -8545,7 +8574,7 @@
 	# Governor of Khorasan, 780 & 782
 	name = "al-Musayyab"
 	dynasty = 1042152 # Dabbid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	730.1.1 = {
 		birth = yes
@@ -8573,7 +8602,7 @@
 	name = "al-Harith"
 	dynasty_house = house_abbasid # Abbasid
 	trait = quraysh
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	father = 33901
 	665.1.1 = {
@@ -8588,7 +8617,7 @@
 	name = "al-Sariyy"
 	dynasty_house = house_abbasid # Abbasid
 	trait = quraysh
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188692
 	705.1.1 = {
@@ -8602,7 +8631,8 @@
 188696 = {
 	name = "Hammad" # general that fought Ustadhsis
 	dynasty = 1042155 # Amrid
-	rite = "shafii"
+	rite = "hanafi"
+	trait = quraysh
 	culture = "bedouin"
 	father = 188692
 	715.1.1 = {
@@ -8783,7 +8813,7 @@
 146026 = {
 	name = "Zufar"
 	dynasty = 101731
-	rite = "shafii"
+	rite = "maliki"
 	culture = "bedouin"
 	father = 146027
 	741.1.1 = {
@@ -8797,7 +8827,7 @@
 146027 = {
 	name = "Asim"
 	dynasty = 101731
-	rite = "shafii"
+	rite = "maliki"
 	culture = "bedouin"
 
 	713.1.1 = {
@@ -9035,7 +9065,7 @@
 146060 = {
 	name = "Salih"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	trait = quraysh
 	father = 33902
@@ -9140,7 +9170,7 @@
 146067 = {
 	name = "Za_ida"
 	dynasty = 1029123 # Al-Shaybani or Shaybanid
-	rite = "shafii"
+	rite = "sahabah"
 	culture = "bedouin"
 
 	father = me_shaybanid_001
@@ -9155,7 +9185,7 @@
 146068 = {
 	name = "Za_ida"
 	dynasty = 1029123
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188604
 	743.1.1 = {
@@ -9169,7 +9199,7 @@
 146069 = {
 	name = "Sharahil"
 	dynasty = 1029123
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188604
 	755.1.1 = {
@@ -9183,7 +9213,7 @@
 146070 = {
 	name = "Mazyad"
 	dynasty = 1029123
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	father = 146067
 	714.1.1 = {
@@ -9197,7 +9227,7 @@
 146071 = {
 	name = "Yazid"
 	dynasty = 1029123
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	trait = education_martial_3
 	trait = diligent
@@ -9213,7 +9243,7 @@
 146072 = {
 	name = "Ahmad"
 	dynasty = 1029123
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 146070
 	740.1.1 = {
@@ -9318,7 +9348,7 @@
 146126 = {
 	name = "Ibrahim"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	trait = quraysh
 	culture = "bedouin"
 	father = 33902
@@ -9499,7 +9529,7 @@
 188607 = {
 	name = "Nasr" # governor of Fars in 775 (Fictional?)
 	dynasty = 1042122 # at-Tamimi
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	736.1.1 = {
 		birth = yes
@@ -9511,7 +9541,7 @@
 188667 = {
 	name = "Isa"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	trait = quraysh
 	culture = "bedouin"
 	father = 33902
@@ -9526,7 +9556,7 @@
 188668 = {
 	name = "Musa"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	trait = quraysh
 	culture = "bedouin"
 	father = 33902
@@ -9541,7 +9571,7 @@
 188669 = {
 	name = "Isa"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188668
@@ -9556,7 +9586,7 @@
 188670 = {
 	name = "Ubaydallah"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "maliki"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188612
@@ -9571,7 +9601,7 @@
 188671 = {
 	name = "Ubaydallah"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "sahabah"
 	culture = "bedouin"
 	trait = quraysh
 	father = 33900
@@ -9587,7 +9617,7 @@
 	name = "Asma"
 	female = yes
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	trait = quraysh
 	father = 33901
@@ -9602,7 +9632,7 @@
 188673 = {
 	name = "Abdullah"
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "tabiun"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188671
@@ -9617,7 +9647,7 @@
 188674 = {
 	name = "Ubaydallah" # made up name
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188673
@@ -9632,7 +9662,7 @@
 188675 = {
 	name = "Harun" # made up name
 	dynasty_house = house_abbasid # Abbasid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	trait = quraysh
 	father = 188673
@@ -9665,7 +9695,7 @@
 188698 = {
 	name = "Isa"
 	dynasty = 809 # Dulafid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = 188699
 	trait = murderer #was a highway robber
@@ -9680,7 +9710,7 @@
 188699 = {
 	name = "Idris"
 	dynasty = 809 # Dulafid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = extra_bedouins_0006
 	720.1.1 = {
@@ -10036,10 +10066,10 @@
 		death = "820.1.1"
 	}
 }
-210019	= {
+210019 = {
 	name = "Hudayj"
 	dynasty_house = house_me_Tujibid # Banu Tujib
-	rite = "shafii" # Unknown, but Banu Tujib became Muslims a year before 'Am al-Wafd (around 630)
+	rite = "sahabah" # Unknown, but Banu Tujib became Muslims a year before 'Am al-Wafd (around 630)
 	culture = "bedouin"
 
 	father = me_tujibid_001 # Jafnah ibn Qatirah al-Tujabi (Found in bedouin_me.txt)
@@ -10050,10 +10080,10 @@
 		death = yes
 	}
 }
-210020  = { # Mu'awiyah ibn Hudayj, Early Islamic commander and governor who aided in the conquest of Egypt, took governance over both Egypt and Ifriqya
+210020 = { # Mu'awiyah ibn Hudayj, Early Islamic commander and governor who aided in the conquest of Egypt, took governance over both Egypt and Ifriqya
 	name = "Mu_awiyah"
 	dynasty_house = house_me_Tujibid # Banu Tujib
-	rite = "shafii"
+	rite = "sahabah"
 	culture = "bedouin"
 	trait = education_martial_3
 	trait = zealous
@@ -13403,7 +13433,7 @@ bedouin0182 = {
 bedouin0183 = {
 	name = "al-Hussayn" # al-Hussayn Banu Attaf, Sheik of Jaen (756-785)
 	dynasty = banu_attaf # Banu Attaf Dynasty
-	rite = shafii
+	rite = maliki
 	culture = bedouin
 	trait = education_stewardship_3
 
@@ -14947,7 +14977,7 @@ extra_bedouins_0004 = {
 extra_bedouins_0006 = {
 	name = "Ma_qal"
 	dynasty = 809 # Dulafid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	685.3.3 = {
 		birth = yes
@@ -14995,7 +15025,7 @@ extra_bedouins_0008 = {
 extra_bedouins_0009 = {
 	name = "Isa"
 	dynasty = 809 # Dulafid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	father = extra_bedouins_0006
 	730.5.1 = {
@@ -15009,7 +15039,7 @@ extra_bedouins_0009 = {
 extra_bedouins_0010 = {
 	name = "Ali"
 	dynasty = arabic_azd # Azdid
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "bedouin"
 	715.3.1 = {
 		birth = yes
@@ -15216,7 +15246,7 @@ extra_bedouins_0019 = {
 extra_bedouins_0020 = {
 	name = "Salema"
 	dynasty = bedouin_salema #Banu Salema
-	rite = shafii
+	rite = sahabah
 	culture = bedouin
 	590.7.2 = {
 		birth = yes
@@ -15231,7 +15261,7 @@ extra_bedouins_0020 = {
 extra_bedouins_0021 = { #Amr Banu Salema, made governor of Hamadan by caliph Ali
 	name = "Amr"
 	dynasty = bedouin_salema #Banu Salema
-	rite = shafii
+	rite = sahabah
 	culture = bedouin
 	father = extra_bedouins_0020
 	625.11.2 = {
@@ -15247,7 +15277,7 @@ extra_bedouins_0021 = { #Amr Banu Salema, made governor of Hamadan by caliph Ali
 fictional_bedouins_0027 = { #fictional, plugging the gap
 	name = "Ali"
 	dynasty = bedouin_salema #Banu Salema
-	rite = ismaili
+	rite = tabiun
 	culture = bedouin
 	father = extra_bedouins_0021
 	650.7.2 = {
@@ -15263,7 +15293,7 @@ fictional_bedouins_0027 = { #fictional, plugging the gap
 fictional_bedouins_0028 = { #fictional, plugging the gap
 	name = "Assad"
 	dynasty = bedouin_salema #Banu Salema
-	rite = ismaili
+	rite = tabiun
 	culture = bedouin
 	father = fictional_bedouins_0027
 	680.10.2 = {
@@ -16242,7 +16272,7 @@ dabbabid_2 = {
 husaynid_1 = {
 	name = "Husayn" # al-Husayn al-Asghar
 	dynasty_house = house_husaynid
-	rite = zayidi
+	rite = tabiun
 	culture = bedouin
 	trait = sayyid
 	father = 33913

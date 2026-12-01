@@ -1,0 +1,377 @@
+﻿# Imam Abu Hanifah al-Nu'man ibn Thabit al-Kūfī, (c. 699 - 767)
+me_abu_hanifah = {
+	name = "an-Nu'man ibn Thabit"
+	dynasty = me_sunni_kufi
+	give_nickname = nick_me_abu_hanifa #Nickname is written without the 'h' to maintain standardisation with vanilla
+	rite = hanafi
+	culture = "levantine"
+	trait = zealous
+	trait = stubborn #Abu Hanifah maintained an independent position toward political authority, and is often imprisoned
+	trait = diligent #Worked as a producer and seller of Khazz, and frequently attended lectures
+
+	trait = education_learning_5
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = intellect_good_3
+
+	699.9.5 = {
+		birth = yes
+	}
+	767.6.18 = {
+		death = yes
+	}
+	767.7.18 = {
+		effect_even_if_dead = {
+			me_canonize_early_muslim_effect = { # ME: no awliya for Sadr al-Islam itself
+				PROVINCE = province:4829 #al-Anbar
+				FAITH = sunni
+			}
+			me_wali_revered_by_effect = { FAITH = sunni }
+		}
+	}
+}
+
+# Imam Malik ibn Anas al-Aṣbaḥī, (c. 711 - 795)
+me_malik_ibn_anas = {
+	name = "Malik ibn Anas"
+	dynasty = me_sunni_asbahi
+	rite = maliki
+	culture = "bedouin"
+	trait = temperate #Famously declared when asked in regards to things he knew nothing of with "The shield of the 'alim is: 'I do not know.' If he neglects it, he will receive a mortal blow."
+	trait = patient
+	trait = just
+
+	trait = education_learning_5
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = lifestyle_mystic #When asked about 'ilm al-batin (inward science), he reportedly replied "Truly none knows the inward science except those who know the outward science!"
+	trait = intellect_good_3
+
+	711.1.1 = {
+		birth = yes
+	}
+	795.1.1 = {
+		death = yes
+	}
+	795.2.1 = {
+		effect_even_if_dead = {
+			me_canonize_early_muslim_effect = { # ME: no awliya for Sadr al-Islam itself
+				PROVINCE = province:6197 #al-Wajh
+				FAITH = sunni
+			}
+			me_wali_revered_by_effect = { FAITH = sunni }
+		}
+	}
+}
+
+# Imam Muhammad ibn Idris al-Shāfi'ī al-Qurashī, (c. 767 - 820)
+me_al_shafii = {
+	name = "Muhammad"
+	dynasty = 7296 #al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	give_nickname = nick_me_al_shafii #Nickname is written as 'al-Shafi'i' instead of 'ash-Shafi'i' to maintain standardisation with vanilla
+	rite = shafii
+	culture = "egyptian" #Died later in life in Fustat
+	trait = diligent
+	trait = just #Known to be a just administrator of Najran but became entangled with political jealousies
+	trait = gregarious #Is an eloquent speaker, he was able to defend himself in front of Harun al-Rashid and is acquitted with the help of al-Shaybani
+
+	trait = quraysh
+	trait = education_learning_5
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = poet #Modern account reports that he became strongly interested in poetry and archery, He also  composed many short poems aimed at addressing morals and behaviour, most famous being al-Diwan
+	trait = lifestyle_hunter
+	trait = intellect_good_3
+
+	father = muttalib_09
+	767.1.1 = {
+		birth = yes
+	}
+	820.1.20 = {
+		death = yes
+	}
+	820.2.20 = {
+		effect_even_if_dead = {
+			me_canonize_early_muslim_effect = { # ME: no awliya for Sadr al-Islam itself
+				PROVINCE = province:6042 #al-Qahirah
+				FAITH = sunni
+			}
+			me_wali_revered_by_effect = { FAITH = sunni }
+		}
+	}
+}
+
+# Imam Ahmad ibn Hanbal al-Dhuhli, (c. 767 - 820)
+me_ibn_hanbal = {
+	name = "Ahmad" #Uses nickname to explain why he's called ibn Hanbal instead of ibn Muhammad
+	dynasty = me_sunni_dhuhli
+	give_nickname = nick_me_ibn_hanbal
+	rite = hanbali
+	culture = "levantine"
+	trait = zealous #Zealous in protecting the Orthodox Sunni doctrine against the Mu'tazilis
+	trait = stubborn #Resisted al-Ma'mun and al-Mu'tasim's attempt to have him assert the createdness of the Qur'an to the point of imprisonment and torture during the Mihna
+	trait = content #Lived in poverty througout his life 
+
+	trait = education_learning_5
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = lifestyle_blademaster #He was recorded to be a soldier, fighting in the war frontiers
+	trait = hajjaj #Performed the Hajj 5 times in his life, twice on foot
+	trait = intellect_good_3
+
+	780.11.1 = {
+		birth = yes
+	}
+	855.8.2 = {
+		death = yes
+	}
+	855.9.2 = {
+		effect_even_if_dead = {
+			me_canonize_early_muslim_effect = { # ME: no awliya for Sadr al-Islam itself
+				PROVINCE = province:4795 #Ukbara
+				FAITH = sunni
+			}
+			me_wali_revered_by_effect = { FAITH = sunni }
+		}
+	}
+}
+
+##Al-Muttalib's line for connecting al-Shafi'i to Abd Manaf and the broader Qurashi
+
+muttalib_01 = { # al-Muttalib ibn Abd Manaf
+	name = "al-Muttalib"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = 163004
+	464.1.1 = {
+		birth = yes
+	}
+	524.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_02 = { # Hashim ibn al-Muttalib
+	name = "Hashim"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_01
+	500.1.1 = {
+		birth = yes
+	}
+	560.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_03 = { # Abd Yazid ibn Hashim
+	name = "Abd Yazid"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_02
+	530.1.1 = {
+		birth = yes
+	}
+	590.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_04 = { # 'Ubayd ibn Abd Yazid
+	name = "'Ubayd"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_03
+	560.1.1 = {
+		birth = yes
+	}
+	626.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_05 = { # al-Sa'ib ibn 'Ubayd
+	name = "al-Sa'ib"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_04
+	590.1.1 = {
+		birth = yes
+	}
+	660.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_06 = { # Shafi' ibn al-Sa'ib
+	name = "Shafi'"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_05
+	620.1.1 = {
+		birth = yes
+	}
+	690.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_07 = { # Uthman ibn Shafi'
+	name = "Uthman"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_06
+	650.1.1 = {
+		birth = yes
+	}
+	715.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_08 = { # al-Abbas ibn Uthman
+	name = "al-Abbas"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_07
+	690.1.1 = {
+		birth = yes
+	}
+	760.1.1 = {
+		death = yes
+	}
+}
+
+muttalib_09 = { # Idris ibn al-Abbas
+	name = "Idris"
+	dynasty = 7296 # al-Qurashī
+	dynasty_house = me_muttalib_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+	trait = quraysh
+
+	father = muttalib_08
+	734.1.1 = {
+		birth = yes
+	}
+	772.1.1 = {
+		death = yes
+	}
+}
+
+me_hanbali_01 = { # Salih ibn Ahmad ibn Hanbal, serves as Qadi of Isfahan
+	name = "Salih"
+	dynasty = me_sunni_dhuhli
+	rite = "hanbali"
+	culture = "levantine"
+
+	trait = education_learning_4
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = diligent #It's recorded that he is the breadwinner of the family
+	trait = trusting #A very obedient son
+	trait = patient
+	trait = intellect_good_2
+
+	diplomacy = 15 # to ensure retention as chancellor
+
+	father = me_ibn_hanbal
+	818.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = 163151 #Dulaf ibn Abd al-Aziz of Isfahan
+		give_council_position = councillor_chancellor
+		effect = {
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 100
+			}
+		}
+	}
+	879.1.1 = {
+		death = yes
+	}
+}
+
+me_hanbali_02 = { # Abdullah ibn Ahmad ibn Hanbal, serves as Qadi of Baghdad
+	name = "Abdullah"
+	dynasty = me_sunni_dhuhli
+	rite = "hanbali"
+	culture = "levantine"
+
+	trait = education_learning_4
+	trait = theologian
+	trait = erudite
+	trait = lifestyle_scholar
+	trait = hafidh
+	trait = diligent
+	trait = gregarious
+	trait = just
+	trait = intellect_good_2
+
+	diplomacy = 12 # to ensure retention as chancellor
+
+	father = me_ibn_hanbal
+	828.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = 34014 #Caliph al-Mu'tazz
+		give_council_position = councillor_chancellor
+		effect = {
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 100
+			}
+		}
+	}
+	903.1.1 = {
+		death = yes
+	}
+}

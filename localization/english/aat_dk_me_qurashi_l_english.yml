@@ -1,0 +1,16 @@
+﻿l_english:
+
+ #Dynasty names
+ dynn_me_asad_dynasty:0 "al-Asadi"
+ dynn_me_zubayrid_dynasty:0 "al-Zubayri"
+ dynn_me_muttalib_dynasty:0 "al-Muttalibi"
+
+ #Nicknames
+ me_nick_hawari_rasulullah:0 "Hawari Rasulullah"
+ me_nick_hawari_rasulullah_desc:1 "[CHARACTER.GetShortUINamePossessiveNoTooltipNoFormat|U] strength of arms, bravery, and willingness to fight for Islam during the Battle of the Trench is so pivotal that the Prophet himself declared: "Every Prophet has a disciple, and my disciple is al-Zubayr." Henceforth, he is known as '$me_nick_hawari_rasulullah$' — Disciple of the Messenger of God."
+
+ me_nick_amir_muminin:0 "Amir al-Mu'minin"
+ me_nick_amir_muminin_desc:1 "After revolting against the tyrannical rule of the Umayyads, [CHARACTER.GetShortUINameNoTooltipNoFormat|U], with the support of many of the dissatisfied Ansar, declared himself '$me_nick_amir_muminin$' — Commander of the Faithful."
+
+ nick_me_jazzir:0 "al-Jazzir"
+ nick_me_jazzir_desc:1 "After being appointed to the governorship of Iraq by his brother Abdullah ibn al-Zubayr, [CHARACTER.GetShortUINameNoTooltipNoFormat|U] declared at his inauguration: "People of al-Basrah, I have been told that you nickname your commanders. I have named myself '$nick_me_jazzir$'" — the Slaughterer."

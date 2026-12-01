@@ -47,13 +47,13 @@
 
  # Religious life among Muslims: the Devoted and Order Member traits (see common/traits/me_trait_override.txt)
  trait_devoted_islam:0 "Sufi" # Muslims of any culture not listed below
- trait_devoted_islam_persianate:0 "Dervish"
- trait_devoted_islam_maghrebi_male:0 "Murabit"
- trait_devoted_islam_maghrebi_female:0 "Murabita"
+ trait_devoted_islam_persianate:0 "Darvish"
+ trait_devoted_islam_maghrebi_male:0 "Murābit"
+ trait_devoted_islam_maghrebi_female:0 "Murābita"
  trait_devoted_islam_sudani:0 "Marabout"
  trait_devoted_islam_somali:0 "Wadaad"
- trait_devoted_islam_arabic_male:0 "Faqir"
- trait_devoted_islam_arabic_female:0 "Faqira"
+ trait_devoted_islam_arabic_male:0 "Faqīr"
+ trait_devoted_islam_arabic_female:0 "Faqīra"
  trait_devoted_islam_child:0 "Young Murid"
  trait_devoted_islam_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has given [ROOT.GetCharacter.GetHerHis] life to the remembrance of God, walking the path under the guidance of a master.\n\n#P Free to marry:#! Islam knows no monasticism, and no vow of celibacy is asked of [ROOT.GetCharacter.GetHerHim]."
  trait_devoted_islam_child_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has been entrusted to a master as a disciple, and will one day walk the path [ROOT.GetCharacter.GetHerselfHimself].\n\n#P Free to marry:#! Islam knows no monasticism, and no vow of celibacy is asked of [ROOT.GetCharacter.GetHerHim]."
@@ -67,7 +67,7 @@
  # Muslim saints: no "Wali" before their names; the Imams and Ali have their own titles (see me_title_flavorization.txt)
  muslim_saint:0 ""
  muslim_female_saint:0 ""
- trait_wali:0 "Waliullah"
+ trait_wali:0 "Waliyyullah"
  trait_waliyya:0 "Waliyyatullah"
  me_imam_saint:0 "Imam"
  me_caliph_saint:0 "Caliph"

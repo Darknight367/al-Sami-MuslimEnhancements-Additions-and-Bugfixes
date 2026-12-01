@@ -403,7 +403,7 @@ me_mudabbirid_004 = {
 me_mudabbirid_005 = {
 	name = "al-Mudabbir"
 	dynasty = me_mudabbirid_dynasty
-	rite = "shafii"
+	rite = "hanafi"
 	culture = "persian"
 
 	740.1.1 = {
@@ -553,7 +553,7 @@ me_barmakid_001 = {
 		birth = yes
 	}
 	730.1.1 = {
-		rite = "shafii"
+		rite = "maliki"
 	}
 	790.1.1 = {
 		death = yes
@@ -570,7 +570,7 @@ me_barmakid_002 = {
 		birth = yes
 	}
 	730.1.1 = {
-		rite = "shafii"
+		rite = "maliki"
 	}
 	790.1.1 = {
 		death = yes

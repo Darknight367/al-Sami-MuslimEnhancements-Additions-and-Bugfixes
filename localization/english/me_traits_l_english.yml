@@ -159,6 +159,7 @@
  nick_me_sahib_az_zaman_desc:0 "The Master of the Age: the Twelfth Imam, hidden from the world, who will return to fill the earth with justice."
  nick_me_al_masuma:0 "al-Ma'suma"
  nick_me_al_masuma_desc:0 "The Immaculate: the name by which the daughter of the seventh Imam has been remembered at her shrine in Qom."
+
  # ME: Sayyid by culture (common/traits/me_traits.txt); Sharif is the Maghrebi and West African usage (shurafa)
  trait_sayyid_iranian:0 "Seyyed"
  trait_sayyida_iranian:0 "Seyyedeh"
@@ -169,3 +170,18 @@
  trait_sayyida_austronesian:0 "Sharifah"
  trait_sayyid_sharif:0 "Sharif"
  trait_sayyida_sharif:0 "Sharifa"
+
+ # ME: Religious Scholar loc for Muslims
+ trait_lifestyle_scholar_islam: "Talib al-Ilm"
+ trait_lifestyle_scholar_islam_character_desc: "This character has started a journey to comprehend the deeper nature of Islam."
+ trait_lifestyle_scholar_islam_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has just started [ROOT.GetCharacter.GetHerHis] journey to comprehend the deeper nature of Islam."
+ trait_lifestyle_scholar_islam_1: "Mubtadi'"
+ trait_lifestyle_scholar_islam_1_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has taken [ROOT.GetCharacter.GetHerHis] first steps into the study of the Qur'an and the Sunnah, understanding its words more than its depths."
+ trait_lifestyle_scholar_islam_2: "Faqih"
+ trait_lifestyle_scholar_islam_2_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] interprets scripture with growing skill, able to explain passages that confound lesser minds, and is often referred upon by others in the matters of the Shari'a."
+ trait_lifestyle_scholar_islam_3: "Mufassir"
+ trait_lifestyle_scholar_islam_3_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is respected for [ROOT.GetCharacter.GetHerHis] keen insight into the Usul (foundations) and Furu' (derivatives) of Islam, as well as its interpretations."
+ trait_lifestyle_scholar_islam_4: "Allamah"
+ trait_lifestyle_scholar_islam_4_desc: "For [ROOT.GetCharacter.GetFirstNameNoTooltip] debating and explaining the Qur'an and the Sunnah is almost easier than talking about the weather."
+ trait_lifestyle_scholar_islam_5: "Mujtahid"
+ trait_lifestyle_scholar_islam_5_desc: "[ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] understanding of the Qur'an and the Sunnah borders on the inspired."

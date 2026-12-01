@@ -6400,7 +6400,7 @@
 168253 = {
 	name = "Mansur"
 	dynasty = 9575
-	rite = "maliki"
+	rite = "tabiun"
 	culture = baranis
 	660.1.1 = {
 		birth = "660.1.1"
@@ -6413,7 +6413,7 @@
 168254 = {
 	name = "Salih"
 	dynasty = 9575
-	rite = "maliki"
+	rite = "tabiun"
 	culture = baranis
 	father = 168253
 	690.1.1 = {
@@ -7457,7 +7457,7 @@ danis0000 = {
 	name = "Immeghar" #fictional ancestor
 	dynasty = baranisdyn002
 
-	rite = shafii
+	rite = hanafi
 	culture = baranis
 	trait = education_stewardship_1
 	trait = masmudi
@@ -7476,7 +7476,7 @@ danis0001 = {
 	name = "Abdul-Azeem" #fictional ancestor
 	dynasty = baranisdyn002
 
-	rite = shafii
+	rite = maliki
 	culture = baranis
 	father = danis0000
 	trait = education_stewardship_1
@@ -7938,7 +7938,7 @@ baranis0027 = {
 khali0001 = { #Banu Khali ancestor (fictional)
 	name = "Khali"
 	dynasty_house = house_khali
-	rite = shafii
+	rite = maliki
 	culture = baranis
 	trait = education_martial_1
 	trait = masmudi

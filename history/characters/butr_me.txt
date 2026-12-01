@@ -682,7 +682,7 @@ me_maghrawa_pre_2 = {
 me_maghrawa_001 = {
 	name = "Sulat" # Ṣūlāt ibn Wanzamār/Wazmār ibn Maghrāw, Apparently met Caliph Uthman ibn Affan who appointed him as leader of his people
 	dynasty = 1027001 # Maghrawid dynasty
-	rite = "shafii"
+	rite = "tabiun"
 	culture = butr #zanata
 	trait = zenata
 	trait = zealous
@@ -699,7 +699,7 @@ me_maghrawa_001 = {
 me_maghrawa_002 = {
 	name = "Khazar" # Khazar ibn Ḥafṣ of Banu Khazar
 	dynasty_house = house_me_khazarids # Banu Khazar
-	rite = shafii
+	rite = maliki
 	culture = butr #zanata
 	trait = zenata
 

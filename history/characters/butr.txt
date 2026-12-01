@@ -1245,7 +1245,7 @@
 273081 = {
 	name = "Talakakin"
 	dynasty = 1069080 #Lamtuna
-	rite = shafii
+	rite = maliki
 	culture = butr #tagelmust
 	trait = sanhaja
 	718.1.1 = {
@@ -1464,7 +1464,7 @@
 273095 = {
 	name = "Tiklan_al-Lamtuni"
 	dynasty = 1069080 #Lamtuna
-	rite = shafii
+	rite = maliki
 	culture = soninke
 	father = 273081
 	trait = sanhaja
@@ -3003,7 +3003,7 @@ butr0015 = {
 1236438 = {
 	name = "Hafs" # Ḥafṣ ibn Ṣūlāt ibn Wanzamār/Wazmār ibn Maghrāw, First Muslim Maghrawa leader
 	dynasty = 1027001 # Maghrawid dynasty
-	rite = "shafii"
+	rite = "maliki"
 	culture = butr #zanata
 	trait = zenata
 

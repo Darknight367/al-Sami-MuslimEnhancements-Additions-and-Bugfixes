@@ -1200,14 +1200,14 @@
 		effect = {
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 350
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = horse_archers
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = tarkhan
@@ -1215,21 +1215,21 @@
 				}
 				men_at_arms = {
 					type = trebuchet
-					stacks = 2
+					stacks = 1
 				}
 				location = province:759
 				origin = province:759
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 350
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = horse_archers
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = tarkhan
@@ -1237,7 +1237,7 @@
 				}
 				men_at_arms = {
 					type = trebuchet
-					stacks = 2
+					stacks = 1
 				}
 				location = province:759
 				origin = province:759
@@ -1245,14 +1245,14 @@
 
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 350
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = horse_archers
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = tarkhan
@@ -1260,21 +1260,21 @@
 				}
 				men_at_arms = {
 					type = trebuchet
-					stacks = 2
+					stacks = 1
 				}
 				location = province:759
 				origin = province:759
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 350
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = horse_archers
-					stacks = 3
+					stacks = 2
 				}
 				men_at_arms = {
 					type = tarkhan
@@ -1282,7 +1282,7 @@
 				}
 				men_at_arms = {
 					type = trebuchet
-					stacks = 2
+					stacks = 1
 				}
 				location = province:759
 				origin = province:759
@@ -2313,36 +2313,36 @@
 		effect = {
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 300
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 5
-				}
-				men_at_arms = {
-					type = horse_archers
 					stacks = 3
 				}
 				men_at_arms = {
-					type = mangonel
+					type = horse_archers
 					stacks = 2
+				}
+				men_at_arms = {
+					type = mangonel
+					stacks = 1
 				}
 				location = province:4855
 				origin = province:4333
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 300
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 5
-				}
-				men_at_arms = {
-					type = horse_archers
 					stacks = 3
 				}
 				men_at_arms = {
-					type = mangonel
+					type = horse_archers
 					stacks = 2
+				}
+				men_at_arms = {
+					type = mangonel
+					stacks = 1
 				}
 				location = province:4855
 				origin = province:4333
@@ -2350,28 +2350,28 @@
 
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 500
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 5
+					stacks = 3
 				}
 				men_at_arms = {
 					type = mangonel
-					stacks = 2
+					stacks = 1
 				}
 				location = province:4859
 				origin = province:4333
 			}
 			spawn_army = {
 				name = event_troop_default_name
-				levies = 500
+				levies = 150
 				men_at_arms = {
 					type = steppe_raiders
-					stacks = 5
+					stacks = 3
 				}
 				men_at_arms = {
 					type = mangonel
-					stacks = 2
+					stacks = 1
 				}
 				location = province:4859
 				origin = province:4333

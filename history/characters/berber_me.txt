@@ -1645,7 +1645,7 @@ me_zirids_007 = {
 	name = "Yazid"
 	dynasty = me_zirid_pre_dynasty
 	trait = sanhaja
-	rite = "shafii"
+	rite = "maliki"
 	culture = baranis
 
 	father = me_zirids_008
@@ -1661,7 +1661,7 @@ me_zirids_008 = {
 	name = "Awsili"
 	dynasty = me_zirid_pre_dynasty
 	trait = sanhaja
-	rite = "shafii"
+	rite = "maliki"
 	culture = baranis
 
 	father = me_zirids_009
@@ -1677,7 +1677,7 @@ me_zirids_009 = {
 	name = "Samlil"
 	dynasty = me_zirid_pre_dynasty
 	trait = sanhaja
-	rite = "shafii"
+	rite = "hanafi"
 	culture = baranis
 
 	father = me_zirids_010

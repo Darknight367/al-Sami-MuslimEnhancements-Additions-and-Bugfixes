@@ -21,7 +21,7 @@
 extra_habbaris_1 = {
 	name = "al-Mundhir" #historical
 	dynasty = 1043005
-	rite = "shafii"
+	rite = "maliki"
 	culture = "levantine"
 	trait = quraysh
 

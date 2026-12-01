@@ -1,0 +1,800 @@
+﻿me_asad_01 = {
+	name = "Khuwaylid"
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_quraysh_013
+	520.1.1 = {
+		birth = yes
+	}
+	585.1.1 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+me_asad_02 = {
+	name = "al-Awwam"
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "pagan"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_asad_01
+	550.1.1 = {
+		birth = yes
+	}
+	600.1.1 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+me_asad_03 = {
+	name = "Khadija" #Khadija bint Khuwaylid Umm al-Mu'minin, first spouse of the Prophet
+	female = yes
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = generous
+	trait = compassionate
+	trait = temperate
+	trait = quraysh
+
+	father = me_asad_01
+	554.1.1 = {
+		birth = yes
+	}
+	594.1.1 = {
+		add_spouse = 33922 #the Prophet himself
+	}
+	619.1.1 = {
+		death = yes
+	}
+	619.2.1 = {
+		effect_even_if_dead = {
+			me_canonize_early_muslim_effect = { # ME: no awliya for Sadr al-Islam itself
+				PROVINCE = province:6224 #as-Sirayn
+				FAITH = sunni
+			}
+			me_wali_revered_by_effect = { FAITH = sunni }
+			me_wali_revered_by_effect = { FAITH = masmudi }
+			me_wali_revered_by_effect = { FAITH = ithna_ashari }
+			me_wali_revered_by_effect = { FAITH = alevi }
+			me_wali_revered_by_effect = { FAITH = ghulat }
+			me_wali_revered_by_effect = { FAITH = ishaqiya }
+			me_wali_revered_by_effect = { FAITH = shia }
+			me_wali_revered_by_effect = { FAITH = qarmatian }
+			me_wali_revered_by_effect = { FAITH = druze }
+			me_wali_revered_by_effect = { FAITH = zayidi }
+			me_wali_revered_by_effect = { FAITH = mutazila }
+		}
+	}
+}
+
+me_asad_04 = {
+	name = "Hind"
+	female = yes
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_asad_02
+	590.1.1 = {
+		birth = yes
+	}
+	650.1.1 = {
+		death = yes
+	}
+}
+
+me_asad_05 = {
+	name = "Umm Habib"
+	female = yes
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_asad_02
+	592.1.1 = {
+		birth = yes
+	}
+	660.1.1 = {
+		death = yes
+	}
+}
+
+me_asad_06 = {
+	name = "al-Sa'ib"
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_asad_02
+	595.1.1 = {
+		birth = yes
+	}
+	655.1.1 = {
+		death = yes
+	}
+}
+
+me_asad_07 = {
+	name = "Abdullah" #Was initially Abd al-Ka'abah
+	dynasty = 7296
+	dynasty_house = me_asad_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_asad_02
+	597.1.1 = {
+		birth = yes
+	}
+	656.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_01 = {
+	name = "al-Zubayr" #al-Zubayr ibn al-Awwam, Sahabi, was guaranteed paradise while he's still alive
+	give_nickname = me_nick_hawari_rasulullah
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_martial_4
+	trait = brave #Volunteered multiple times to gather intelligence at the behest of the Prophet when many others faltered
+	trait = just #Lawgiver, his administration left a lasting impact for Egyptian jurists
+	trait = zealous 
+	trait = holy_warrior
+	trait = flexible_leader #Shrewd and uses military deception in battles
+	trait = lifestyle_blademaster #A Mubarizun
+	trait = hafidh #A known Mufassir and Muhaddith, many hadiths are attributed to him
+
+	father = me_asad_02
+	594.1.1 = {
+		birth = yes
+	}
+	656.1.1 = {
+		death = {
+			death_reason = death_assassination
+		}
+	}
+}
+
+me_zubayrid_02 = {
+	name = "Abdullah" #Abdullah ibn al-Zubayr, the only Zubayrid Caliph
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+	
+	trait = quraysh
+	trait = education_martial_3
+	trait = ambitious #Ambitious and just as he revolted against the tyranny of the Umayyads and established himself as an independant Caliph
+	trait = just
+	trait = brave #Has been on the battlefield with his father since he was still a child, lauded by Caliph Uthman in the conquest of Ifriqiya
+
+	father = me_zubayrid_01
+	624.1.1 = {
+		birth = yes
+	}
+	683.1.1 = {
+		give_nickname = me_nick_amir_muminin
+	}
+	692.1.1 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+me_zubayrid_03 = {
+	name = "Amr" #Amr ibn al-Zubayr, the head of Medina's Shurtah expedition to capture his estranged brother Abdullah
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "sahabah"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = deceitful #Fraudulently altered the letter of Mu'awiyah to give him more money than was needed to clear his debts
+	trait = greedy
+
+	father = me_zubayrid_01
+	626.1.1 = {
+		birth = yes
+	}
+	682.1.1 = {
+		death = {
+			death_reason = death_wounds
+		}
+	}
+}
+
+me_zubayrid_04 = {
+	name = "Urwa" # Urwa ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_4
+	trait = forgiving #Reconciled with the Umayyads after his brother, Abdullah's revolt and maintain correspondence with them throughout his life
+	trait = erudite #Regarded as the founding figure of Mulim historical study
+	trait = calm
+	
+	father = me_zubayrid_01
+	643.1.1 = { 
+		birth = yes
+	}
+	713.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_05 = { #Mus'ab ibn al-Zubayr, Zubayrid governor of Iraq
+	name = "Mus'ab"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_martial_3 #Zubayrid commander and governor of Iraq
+	trait = callous #Abu Mikhnaf and Ibn Umar accused Mus'ab of massacring 7,000 Kufans. While al-Waqidi mentions he executed 700 Arabs and all of the Persians, and afterward massacred 6,000 Kufan sympathizers. All due to pressure of vengeful tribal nobles
+	trait = wrathful #Declared to the people of Basra on his inauguration: "People of al-Basrah, I have been told that you nickname your commanders. I have named myself 'al-Jazzir' (the Slaughterer)."
+	trait = vengeful #After winning the standoff with Abd al-Malik, he severely punished any remaining Umayyad loyalists. Insulted, lashed, shaved their hairs and beards, razed their house, exposed them to the sun, and forced them to divorce their wives.
+	trait = loyal #Served his brother loyally in Iraq
+
+	father = me_zubayrid_01
+	645.1.1 = {
+		birth = yes
+	}
+	686.1.1 = {
+		give_nickname = nick_me_jazzir
+	}
+	691.1.1 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+me_zubayrid_06 = {
+	name = "al-Mundhir" # al-Mundhir ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_01
+	650.1.1 = {
+		birth = yes
+	}
+	692.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_07 = {
+	name = "Abbad" # Abbad ibn Abdullah ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_3 #The qadi of Mecca when it was ruled by his father
+	trait = hafidh #Narrator of hadiths
+	trait = just # Deemed as a trustworthy narrator by many hadith scholars
+	trait = temperate
+
+	father = me_zubayrid_02
+	650.1.1 = {
+		birth = yes
+	}
+	720.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_08 = {
+	name = "Hamza" # Hamza ibn Abdullah ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+	
+	father = me_zubayrid_02
+	655.1.1 = {
+		birth = yes
+	}
+	725.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_09 = {
+	name = "Thabit" # Thabit ibn Abdullah ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_02
+	658.1.1 = {
+		birth = yes
+	}
+	725.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_10 = {
+	name = "Khubayb" # Khubayb ibn Abdullah ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_02
+	660.1.1 = {
+		birth = yes
+	}
+	712.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_11 = {
+	name = "Hisham" # Hisham ibn Urwa ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_04
+	680.1.1 = {
+		birth = yes
+	}
+	763.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_12 = {
+	name = "Isa" # Isa ibn Mus'ab ibn al-Zubayr
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_05
+	670.1.1 = {
+		birth = yes
+	}
+	691.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_13 = {
+	name = "Mus'ab" # Mus'ab ibn Thabit ibn Abdullah
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_09
+	690.1.1 = {
+		birth = yes
+	}
+	774.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_14 = {
+	name = "Abdullah" # Abdullah ibn Mus'ab ibn Thabit
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_13
+	729.1.1 = {
+		birth = yes
+	}
+	800.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_15 = {
+	name = "Bakkar" # Bakkar ibn Abdullah ibn Mus'ab, qadi of Medina
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_3
+
+	father = me_zubayrid_14
+	750.1.1 = {
+		birth = yes
+	}
+	828.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_16 = {
+	name = "Mus'ab" # Mus'ab ibn Abdullah ibn Mus'ab al-Zubayri, author of Nasab Quraysh
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_3
+
+	father = me_zubayrid_14
+	773.1.1 = {
+		birth = yes
+	}
+	851.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_17 = {
+	name = "al-Zubayr" # al-Zubayr ibn Bakkar, Qadi of Mecca, leading Arab Muslim historian and genealogist
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_4
+	trait = erudite
+	trait = just
+	trait = patient
+	trait = honest
+	trait = lifestyle_scholar
+	trait = hafidh
+
+	father = me_zubayrid_15
+	788.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = me_medina_001 #Ali ibn al-Husayn Muhammadid
+		give_council_position = councillor_chancellor
+		effect = {
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 75
+			}
+		}
+	}
+	870.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_18 = {
+	name = "Mus'ab" # Mus'ab ibn al-Zubayr ibn Bakkar, no information regarding him other than he has a son named Ja'far. Made him with similar stats as his father to show the pedagogy
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_learning_3
+	trait = just
+	trait = craven
+	trait = trusting
+	trait = hafidh
+
+	father = me_zubayrid_17
+	815.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = me_medina_001 #Ali ibn al-Husayn Muhammadid
+		effect = {
+			add_trait = hafidh
+			add_trait_xp = {
+				trait = hafidh
+				value = 50
+			}
+		}
+	}
+	875.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_19 = {
+	name = "Ja'far" # Ja'far ibn Mus'ab ibn al-Zubayr ibn Bakkar, no information regarding him
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = hafidh
+	trait = education_learning_3
+	trait = patient
+	trait = stubborn
+	trait = brave
+
+	father = me_zubayrid_18
+	850.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = me_medina_001 #Ali ibn al-Husayn Muhammadid
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_20 = {
+	name = "Harun" # Harun ibn Bakkar
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "maliki"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_martial_3
+	trait = brave
+	trait = stubborn
+	trait = impatient
+
+	father = me_zubayrid_15
+	800.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = me_medina_001 #Ali ibn al-Husayn Muhammadid
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_21 = { #Umar ibn Mus'ab ibn al-Zubayr
+	name = "Umar"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_05
+	665.1.1 = {
+		birth = yes
+	}
+	725.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_22 = { #Mus'ab ibn Umar ibn Mus'ab ibn al-Zubayr
+	name = "Mus'ab"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_21
+	705.1.1 = {
+		birth = yes
+	}
+	755.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_23 = { #Ja'far ibn Mus'ab ibn al-Zubayr
+	name = "Ja'far"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_05
+	670.1.1 = {
+		birth = yes
+	}
+	800.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_24 = { #Ibrahim ibn Ja'far ibn Mus'ab ibn al-Zubayr
+	name = "Ibrahim"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_23
+	750.1.1 = {
+		birth = yes
+	}
+	820.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_25 = { #Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Hamza"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "tabiun"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_05
+	675.1.1 = {
+		birth = yes
+	}
+	755.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_26 = { #Imarah ibn Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Imarah"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_25
+	710.1.1 = {
+		birth = yes
+	}
+	780.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_27 = { #Muhammad ibn Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Muhammad"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_25
+	715.1.1 = {
+		birth = yes
+	}
+	800.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_28 = { #Hamza ibn Muhammad ibn Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Hamza"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+
+	father = me_zubayrid_27
+	755.1.1 = {
+		birth = yes
+	}
+	830.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_29 = { #Ibrahim ibn Hamza ibn Muhammad ibn Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Ibrahim"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_martial_3
+
+	father = me_zubayrid_28
+	790.1.1 = {
+		birth = yes
+	}
+	855.1.1 = {
+		death = yes
+	}
+}
+
+me_zubayrid_30 = { #Mus'ab ibn Ibrahim ibn Hamza ibn Muhammad ibn Hamza ibn Mus'ab ibn al-Zubayr
+	name = "Mus'ab"
+	dynasty = 7296
+	dynasty_house = me_zubayrid_dynasty
+	rite = "hanafi"
+	culture = "bedouin"
+
+	trait = quraysh
+	trait = education_martial_4
+	trait = wrathful
+	trait = brave
+	trait = ambitious
+	trait = lifestyle_blademaster
+	trait = whole_of_body
+
+	father = me_zubayrid_29
+	835.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = 34017 #al-Muwaffaq ibn al-Mutawakkil
+		give_council_position = councillor_marshal
+	}
+	915.1.1 = {
+		death = yes
+	}
+}
